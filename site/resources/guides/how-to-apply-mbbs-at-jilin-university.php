@@ -5,11 +5,11 @@
 return [
     'updated' => '2026-11-27',
     'title' => 'How to Apply for MBBS at Jilin University: Steps and Documents',
-    'description' => 'Apply for MBBS at Jilin University: entry conditions, the eight documents, the pre-admission letter, the X visa with the JW202 form and arrival in Changchun.',
+    'description' => 'Apply for MBBS at Jilin University: entry requirements, the documents, the pre-admission letter, the X visa with the JW202 form and arrival in Changchun.',
     'keywords' => 'how to apply Jilin University MBBS, Jilin University admission, JLU application documents, JW202 X visa, pre-admission letter, MBBS application China',
     'eyebrow' => 'Application guide',
     'h1' => 'How to Apply for MBBS at Jilin University: Step by Step',
-    'lead' => 'The application route for the English-taught MBBS at Jilin University, from checking your eligibility to registering on campus in Changchun, with the documents you must prepare.',
+    'lead' => 'The application route for the English-taught MBBS at Jilin University, from checking the entry requirements to registering on campus in Changchun, with the documents you must prepare.',
     'crumb' => 'How to apply',
     'cta' => 'Start your application',
     'sections' => [
@@ -17,7 +17,7 @@ return [
         ['id' => 'overview', 'eyebrow' => 'Overview', 'h' => 'The route in six steps', 'p' => [
             "The application has six steps. We can help you prepare your part. Contact us for the current intake dates.",
         ], 'list' => [
-            'Check your eligibility',
+            'Check the entry requirements',
             'Prepare your documents',
             'Complete the application form and attach scanned copies',
             'Receive the pre-admission letter and pay the fees promptly',
@@ -25,23 +25,22 @@ return [
             'Travel to Changchun, register by the date given and attend orientation',
         ], 'img' => ['src' => 'images/campus2.webp', 'alt' => 'A building on the Jilin University campus', 'caption' => 'You register on campus in Changchun.']],
 
-        ['id' => 'eligibility', 'eyebrow' => 'Step 1', 'h' => 'Check your eligibility', 'p' => [
-            "You should have completed, or be completing, Grade 12 or an equivalent. You need TOEFL iBT 70 or above (each section at least 15) or IELTS 6.0 or above (each band at least 5.0), and 70 (or grade C) or above in mathematics, physics, chemistry and biology. The medical faculty also holds an interview. No HSK is needed.",
+        ['id' => 'eligibility', 'eyebrow' => 'Step 1', 'h' => 'Check the entry requirements', 'p' => [
+            "There are seven entry requirements. You must be 18 to 30 years old (applicants under 18 submit a guardian's guarantee) and a non-Chinese citizen holding a valid foreign passport. You need high-school graduation or equivalent, and 70 (or grade C) or above in mathematics, physics, chemistry and biology.",
+            "For English you need TOEFL iBT 70 or above (each section at least 15) or IELTS 6.0 or above (each band at least 5.0). The medical faculty holds an interview, which decides the final admission. You must also be in good health and abide by Chinese law and the university's rules.",
         ]],
 
         ['id' => 'documents', 'eyebrow' => 'Step 2', 'h' => 'Prepare your documents', 'p' => [
-            "Eight documents are needed. Prepare clear scans of each one before you start the online application.",
+            "Prepare clear scans of the following general list before you start the online application. The university may ask for more.",
         ], 'list' => [
             'Online application form',
-            'Grade 12 certificate and transcript',
-            'Recent passport-size photograph with a white background',
-            'Passport copy valid for at least 18 months',
-            'Proof of financial capability',
-            'Physical examination report (Foreigner Physical Examination Form)',
+            'High-school certificate and transcripts',
+            'Recent photograph',
+            'Passport copy',
+            'Foreigner Physical Examination Form',
             'English test result (IELTS or TOEFL)',
-            'Police clearance certificate',
         ], 'sub' => [
-            ['h' => 'Passport validity', 'p' => ["The passport must still be valid for at least 18 months."]],
+            ['h' => 'If more is needed', 'p' => ["This is a general list. If the university asks for more, our team will tell you which document is missing and help you prepare it."]],
         ], 'img' => ['src' => 'images/campus3.webp', 'alt' => 'Jilin University building and lawn', 'caption' => 'Jilin University, Changchun.']],
 
         ['id' => 'apply', 'eyebrow' => 'Step 3', 'h' => 'Complete the application', 'p' => [
@@ -61,8 +60,8 @@ return [
         ], 'img' => ['src' => 'images/campus5.webp', 'alt' => 'Front view of a Jilin University building', 'caption' => 'Front view of a Jilin University building.']],
     ],
     'faqs' => [
-        ['How many documents do I need?', 'Eight: including an English test result (IELTS or TOEFL) and a police clearance certificate.'],
-        ['Do I need an HSK certificate?', 'No. The MBBS does not require an HSK examination.'],
+        ['Which documents do I need?', 'A general list: the online application form, high-school certificate and transcripts, a recent photograph, a passport copy, the Foreigner Physical Examination Form and an English test result (IELTS or TOEFL). The university may ask for more.'],
+        ['Do I need an HSK certificate?', 'HSK is not part of the MBBS entry requirements. The English test result is the language requirement.'],
         ['What is the JW202 form?', 'It is a personal information form from the university, used together with the pre-admission letter when you apply for the X student visa. It must be signed by hand.'],
         ['What is the application fee?', '¥600 for the MBBS. It is non-refundable once processed.'],
         ['When are the intakes?', 'Contact us for the current dates.'],

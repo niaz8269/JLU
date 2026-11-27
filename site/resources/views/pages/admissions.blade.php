@@ -136,19 +136,23 @@
                                     <div class="requirement-card">
                                         <h5><i class="fas fa-graduation-cap text-primary me-2"></i>MBBS (Clinical Medicine)</h5>
                                             <ul class="mt-3">
-                                                <li>Completed or completing Grade 12 (or equivalent)</li>
-                                                <li>TOEFL iBT 70 or above (each section at least 15) or IELTS 6.0 or above (each band at least 5.0)</li>
-                                                <li>70 (or grade C) or above in mathematics, physics, chemistry and biology</li>
-                                                <li>An interview by the medical faculty</li>
-                                                <li>No HSK is required for the MBBS</li>
+                                                <li>Age 18 to 30 (applicants under 18 need a guardian's guarantee)</li>
+                                                <li>A non-Chinese citizen holding a valid foreign passport</li>
+                                                <li>High-school graduation or equivalent</li>
+                                                <li>Mathematics, physics, chemistry and biology at 70 (or grade C) or above</li>
+                                                <li>TOEFL iBT 70 or above with at least 15 in each section, or IELTS 6.0 or above with at least 5.0 in each band</li>
+                                                <li>An interview run by the medical faculty, which decides the final admission</li>
+                                                <li>Good health, and abiding by Chinese law and the university's rules</li>
+                                                </ul>
+                                                <h6 class="mt-3">Documents to prepare</h6>
+                                                <ul>
                                                 <li>Online application form</li>
-                                                <li>Grade 12 certificate and transcript</li>
-                                                <li>Recent passport-size photograph (white background)</li>
-                                                <li>Passport copy valid for at least 18 months</li>
-                                                <li>Proof of financial capability</li>
-                                                <li>Physical examination report (Foreigner Physical Examination Form)</li>
+                                                <li>High-school certificate and transcripts</li>
+                                                <li>Recent photograph</li>
+                                                <li>Passport copy</li>
+                                                <li>Foreigner Physical Examination Form</li>
                                                 <li>English test result (IELTS or TOEFL)</li>
-                                                <li>Police clearance certificate</li>
+                                                <li>This is a general list; the university may ask for more</li>
                                             </ul>
                                     </div>
 
@@ -215,7 +219,7 @@
                                         <div class="step-number">2</div>
                                         <div class="step-content">
                                             <h6>Prepare Documents</h6>
-                                            <p>Gather the documents listed under Admission Requirements, such as your academic certificate and transcript, passport copy and health report.</p>
+                                            <p>Gather the documents listed under Admission Requirements, such as your high-school certificate and transcripts, passport copy and Foreigner Physical Examination Form.</p>
                                         </div>
                                     </div>
 

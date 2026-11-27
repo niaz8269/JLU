@@ -30,7 +30,7 @@ return [
             'caption' => 'Application routes at Jilin University',
             'head' => ['Route', 'Applicants', 'Key date'],
             'rows' => [
-                ['MBBS (English-taught)', 'Grade 12 or equivalent', 'Contact us for intake dates'],
+                ['MBBS (English-taught)', 'Age 18 to 30, high-school graduates', 'Contact us for intake dates'],
                 ['Foundation (Pre-Medical)', 'Age 18–30, high-school graduates', 'Apply by 31 December 2026'],
                 ["Chinese-taught bachelor's majors", 'Age 18–30, high-school completion', 'Contact us for 2027 deadlines'],
                 ['Chinese Language and Culture Study', 'Age 18–60', 'Spring: 31 December 2026; autumn: 30 June 2027'],
@@ -40,7 +40,7 @@ return [
         ], 'img' => ['src' => 'images/campus2.webp', 'alt' => 'A building on the Jilin University campus in Changchun', 'caption' => 'Jilin University campus.']],
 
         ['id' => 'medicine', 'eyebrow' => 'Medicine', 'h' => 'Applying for the MBBS or the Foundation programme', 'p' => [
-            "The MBBS is a six-year English-taught course: five years of study and a one-year supervised internship. Applicants need a language test result, 70 (or grade C) or above in mathematics, physics, chemistry and biology, and an interview with the medical faculty. No HSK is required.",
+            "The MBBS is a six-year English-taught course: five years of study and a one-year supervised internship. Applicants must be 18 to 30, hold a valid foreign passport, have graduated from high school and score 70 (or grade C) or above in mathematics, physics, chemistry and biology. They also need an IELTS or TOEFL result, and an interview with the medical faculty decides the final admission.",
             "The one-semester Foundation programme is a separate programme that runs from March to June 2027. Applications for it close on 31 December 2026, and registration on campus is on 1 March 2027. Completing it gives a chance to enter the clinical medicine bachelor, and top scorers are considered for priority MBBS admission.",
         ], 'link' => ['mbbs-eligibility-and-requirements-jilin-university', 'Check the MBBS requirements'], 'img' => ['src' => 'images/campus3.webp', 'alt' => 'Jilin University building and lawn', 'caption' => 'Jilin University campus.']],
 
@@ -61,7 +61,7 @@ return [
         ['id' => 'steps', 'eyebrow' => 'Process', 'h' => 'How the MBBS application works', 'p' => [
             "The MBBS application has six steps:",
         ], 'list' => [
-            'Check your eligibility.',
+            'Check the entry requirements.',
             'Prepare your documents.',
             'Apply online and attach scanned copies.',
             'Receive the pre-admission letter and pay the fees promptly.',
@@ -72,9 +72,9 @@ return [
     'faqs' => [
         ['When can I apply to Jilin University for 2027?', "It depends on the programme. The Foundation programme and the spring Chinese course close on 31 December 2026, the Environmental Engineering master's on 8 January 2027, and master's and PhD applications open in December 2026."],
         ['What is the application fee?', "The MBBS and the Environmental Engineering master's each carry a ¥600 application fee. Contact us for the fee for other programmes."],
-        ['Do I need HSK to apply?', "Not for the English-taught MBBS. Chinese-taught master's and PhD programmes ask for HSK 4 with 180 or more, and Chinese-taught bachelor's programmes set a level per programme."],
-        ['Is there an age limit?', "Foundation and Chinese-taught bachelor's applicants must be 18 to 30, master's applicants under 40, PhD applicants under 55 and Chinese language applicants 18 to 60."],
+        ['Do I need HSK to apply?', "HSK is not part of the MBBS entry requirements. Chinese-taught master's and PhD programmes ask for HSK 4 with 180 or more, and Chinese-taught bachelor's programmes set a level per programme."],
+        ['Is there an age limit?', "MBBS, Foundation and Chinese-taught bachelor's applicants must be 18 to 30, master's applicants under 40, PhD applicants under 55 and Chinese language applicants 18 to 60."],
         ['What are the MBBS intake dates?', 'Contact us for the current intake dates.'],
-        ['Which documents do I need first?', 'Contact us for the document list of the programme you want. The eight MBBS documents are listed in the MBBS application guide.'],
+        ['Which documents do I need first?', 'Contact us for the document list of the programme you want. The general MBBS document list is in the MBBS application guide.'],
     ],
 ];

@@ -30,8 +30,8 @@ return [
                 ['Degree', 'MBBS (Bachelor of Medicine, Bachelor of Surgery), Clinical Medicine'],
                 ['Duration', '6 years: 5 years of study and a 1-year clinical internship'],
                 ['Language of teaching', 'English'],
-                ['English requirement', 'IELTS 6.0 or above, or TOEFL iBT 70 or above'],
-                ['HSK', 'Not required for the MBBS'],
+                ['English requirement', 'IELTS 6.0 or above (each band 5.0+), or TOEFL iBT 70 or above (each section 15+)'],
+                ['Age', '18 to 30 (applicants under 18 need a guardian\'s guarantee)'],
                 ['Tuition', '¥36,000 per year'],
                 ['Application fee', '¥600'],
                 ['Hostel', '¥25–35 per day, room upgrades extra'],
@@ -46,22 +46,20 @@ return [
         ], 'img' => ['src' => 'images/campus3.webp', 'alt' => 'Jilin University building seen from the front lawn', 'caption' => 'The university has seven campuses.']],
 
         ['id' => 'eligibility', 'eyebrow' => 'Who can apply', 'h' => 'Eligibility', 'p' => [
-            "You should have completed, or be completing, Grade 12 or an equivalent qualification.",
-            "Your English must be shown by a test result: TOEFL iBT 70 or above (each section at least 15) or IELTS 6.0 or above (each band at least 5.0). Your results in mathematics, physics, chemistry and biology must each be 70 (or grade C) or above. The medical faculty then holds an interview with you.",
-            "The MBBS does not require an HSK examination. If you are unsure whether your marks meet the conditions, send us your transcript and we will check it with you.",
+            "There are seven entry requirements. You must be 18 to 30 years old (applicants under 18 submit a guardian's guarantee) and be a non-Chinese citizen holding a valid foreign passport. You need high-school graduation or an equivalent qualification, and mathematics, physics, chemistry and biology must each be 70 (or grade C) or above.",
+            "Your English must be shown by a test result: TOEFL iBT 70 or above (each section at least 15) or IELTS 6.0 or above (each band at least 5.0). The medical faculty holds an interview, which decides the final admission. You must also be in good health and abide by Chinese law and the university's rules.",
+            "If you are unsure whether your marks meet the conditions, send us your transcript and we will check it with you. Our eligibility guide covers each requirement in turn.",
         ]],
 
         ['id' => 'documents', 'eyebrow' => 'Paperwork', 'h' => 'Documents you need', 'p' => [
-            "There are eight items. Prepare clear scans of each one before you start the online application.",
+            "Prepare clear scans of the following general list before you start the online application. The university may ask for more.",
         ], 'list' => [
             'Online application form',
-            'Grade 12 certificate and transcript',
-            'A recent passport-size photograph with a white background',
-            'Copy of your passport, valid for at least 18 months',
-            'Proof of financial capability',
-            'Physical examination report (Foreigner Physical Examination Form)',
+            'High-school certificate and transcripts',
+            'A recent photograph',
+            'Copy of your passport',
+            'Foreigner Physical Examination Form',
             'English test result (IELTS or TOEFL)',
-            'Police clearance certificate',
         ], 'img' => ['src' => 'images/campus4.webp', 'alt' => 'A campus of Jilin University', 'caption' => 'A Jilin University campus.']],
 
         ['id' => 'costs', 'eyebrow' => 'Money', 'h' => 'What it costs', 'p' => [
@@ -76,7 +74,7 @@ return [
         ['id' => 'steps', 'eyebrow' => 'Process', 'h' => 'How the application works', 'p' => [
             "The steps are the same for every applicant. Our application guide walks through them in more detail.",
         ], 'list' => [
-            'Check that you meet the eligibility conditions',
+            'Check that you meet the entry requirements',
             'Prepare the documents listed above',
             'Complete the application form online and attach scanned copies',
             'Receive the pre-admission letter, and pay the fees promptly',
@@ -86,9 +84,9 @@ return [
     ],
     'faqs' => [
         ['How long is the MBBS at Jilin University?', 'It is a six-year programme: five years of academic study and a one-year supervised clinical internship.'],
-        ['Is the MBBS taught in English?', 'Yes. The programme is taught in English and does not require an HSK examination. You need IELTS 6.0 or above, or TOEFL iBT 70 or above.'],
+        ['Is the MBBS taught in English?', 'Yes. The programme is taught in English. You need IELTS 6.0 or above, or TOEFL iBT 70 or above; HSK is not part of the MBBS entry requirements.'],
         ['What is the tuition fee?', 'Tuition is ¥36,000 a year. The application fee is ¥600 and the hostel costs ¥25 to ¥35 a day. Books, stationery, the dormitory deposit, airfare and personal expenses are not included.'],
-        ['What marks do I need?', 'Mathematics, physics, chemistry and biology must each be at 70 (or grade C) or above, and the medical faculty holds an interview.'],
+        ['What are the entry requirements?', 'Age 18 to 30; a valid foreign passport as a non-Chinese citizen; high-school graduation; 70 (or grade C) in mathematics, physics, chemistry and biology; TOEFL iBT 70 or IELTS 6.0; the medical faculty interview; and good health with respect for Chinese law and university rules.'],
         ['Where can I do the internship?', 'The internship may be at Jilin University affiliated hospitals, in your home country or elsewhere, subject to the university\'s approval.'],
         ['When are the intakes?', 'Contact us for the current intake dates before you plan travel.'],
         ['Who runs this website?', 'This site offers admissions guidance and application support. Our team helps you with documents, applications and arrival planning.'],

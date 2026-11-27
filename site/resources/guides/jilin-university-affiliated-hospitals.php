@@ -58,6 +58,6 @@ return [
         ['Where do MBBS students do their internship?', "The one-year supervised internship can be done at Jilin University's affiliated hospitals, in the home country or elsewhere, subject to the university's approval."],
         ['Which school teaches the MBBS?', 'The College of Basic Medical Sciences, founded in 1954, runs the MBBS for international students.'],
         ['What clinical schools does the university have?', 'The Norman Bethune First, Second and Third Schools of Clinical Medicine and the School of Stomatology.'],
-        ['Is HSK needed for the MBBS internship?', 'The MBBS itself needs no HSK. For the BDS, HSK 4 must be passed before an internship in China.'],
+        ['Is HSK needed for the MBBS internship?', 'HSK is not part of the MBBS entry requirements. For the BDS, HSK 4 must be passed before an internship in China.'],
     ],
 ];

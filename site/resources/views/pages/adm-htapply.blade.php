@@ -6,7 +6,7 @@
     <div class="container">
         <span class="ds-eyebrow" style="color:#cfdcff">Admissions</span>
         <h1>Jilin University — How to Apply</h1>
-        <p>Eligibility, required documents and the step-by-step application process for international MBBS students, with our guidance.</p>
+        <p>Entry requirements, documents and the step-by-step application process for international MBBS students, with our guidance.</p>
     </div>
 </section>
 
@@ -27,31 +27,30 @@
 
         <div class="hta-req-grid">
             <div class="ds-card hta-req-card">
-                <h3>General Eligibility</h3>
+                <h3>Age and Citizenship</h3>
                 <ul>
-                    <li>Completed or completing Grade 12 (or equivalent).</li>
-                    <li>70 (or grade C) or above in mathematics, physics, chemistry and biology.</li>
-                    <li>An interview by the medical faculty.</li>
+                    <li>Age 18 to 30 (applicants under 18 need a guardian's guarantee).</li>
+                    <li>A non-Chinese citizen holding a valid foreign passport.</li>
                 </ul>
             </div>
             <div class="ds-card hta-req-card">
-                <h3>Language</h3>
+                <h3>Academic Background</h3>
                 <ul>
-                    <li>No HSK is required for the MBBS.</li>
-                    <li>TOEFL iBT 70 or above (each section at least 15) or IELTS 6.0 or above (each band at least 5.0).</li>
+                    <li>High-school graduation or equivalent.</li>
+                    <li>Mathematics, physics, chemistry and biology at 70 (or grade C) or above.</li>
                 </ul>
             </div>
             <div class="ds-card hta-req-card">
-                <h3>Health Certificate</h3>
+                <h3>English</h3>
                 <ul>
-                    <li>Physical examination report (Foreigner Physical Examination Form).</li>
+                    <li>TOEFL iBT 70 or above with at least 15 in each section, or IELTS 6.0 or above with at least 5.0 in each band.</li>
                 </ul>
             </div>
             <div class="ds-card hta-req-card">
-                <h3>Passport and Visa</h3>
+                <h3>Interview, Health and Conduct</h3>
                 <ul>
-                    <li>Passport copy valid for at least 18 months.</li>
-                    <li>X student visa, applied for with the pre-admission letter and JW202 form.</li>
+                    <li>An interview run by the medical faculty, which decides the final admission.</li>
+                    <li>Good health, and abiding by Chinese law and the university's rules.</li>
                 </ul>
             </div>
         </div>
@@ -92,14 +91,13 @@
         <div class="ds-card hta-docs">
             <ul>
                 <li>Online application form.</li>
-                <li>Grade 12 certificate and transcript.</li>
-                <li>Passport copy valid for at least 18 months.</li>
-                <li>Recent passport-size photograph with a white background.</li>
-                <li>Proof of financial capability.</li>
-                <li>Physical examination report (Foreigner Physical Examination Form).</li>
+                <li>High-school certificate and transcripts.</li>
+                <li>Recent photograph.</li>
+                <li>Passport copy.</li>
+                <li>Foreigner Physical Examination Form.</li>
                 <li>English test result (IELTS or TOEFL).</li>
-                <li>Police clearance certificate.</li>
             </ul>
+            <p style="margin:1rem 0 0">This is a general list. The university may ask for more.</p>
         </div>
 
     </div>

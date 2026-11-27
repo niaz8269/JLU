@@ -33,7 +33,7 @@
                 <div class="card feature-card p-3 h-100">
                     <div class="card-body">
                         <h5 class="card-title"><i class="fas fa-info-circle"></i> <span>Document Checklist</span></h5>
-                        <p class="card-text">We walk you through each required document, from your Grade 12 certificate and transcript to your passport copy and health report.</p>
+                        <p class="card-text">We walk you through each required document, from your high-school certificate and transcripts to your passport copy and Foreigner Physical Examination Form.</p>
                     </div>
                 </div>
             </div>

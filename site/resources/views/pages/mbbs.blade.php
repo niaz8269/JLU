@@ -105,7 +105,7 @@
         <div class="ds-section-head ds-section-head--left" style="max-width:820px"><span class="ds-eyebrow">Eligibility</span><h2 class="ds-title">{{ $t['mbbs_eligibility_title'] }}</h2></div>
         <ul class="mbbs-reqs">
             @foreach ($mbbsEligibility as $e)
-            <li><i class="fas fa-check-circle"></i> {{ $e[0] }}</li>
+            <li><i class="fas fa-check-circle"></i> {{ implode(': ', array_filter($e, fn ($c) => $c !== '')) }}</li>
             @endforeach
         </ul>
     </div>
