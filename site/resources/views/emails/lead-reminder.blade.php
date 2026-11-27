@@ -11,7 +11,7 @@
     <li>your passport copy and a recent photograph</li>
     <li>your high-school certificate and transcripts</li>
     <li>the Foreigner Physical Examination Form</li>
-    <li>your English test result (IELTS or TOEFL)</li>
+    <li>your English proficiency certificate</li>
     <li>the university may ask for more</li>
   </ul>
   <p><a href="{{ $portalUrl }}" style="display: inline-block; background: #0830b8; color: #ffffff; padding: 10px 18px; border-radius: 8px; text-decoration: none; font-weight: bold;">{{ $registered ? 'Continue my application' : 'Start my application' }}</a></p>

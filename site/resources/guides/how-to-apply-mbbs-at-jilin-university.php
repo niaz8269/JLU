@@ -27,7 +27,7 @@ return [
 
         ['id' => 'eligibility', 'eyebrow' => 'Step 1', 'h' => 'Check the entry requirements', 'p' => [
             "There are seven entry requirements. You must be 18 to 30 years old (applicants under 18 submit a guardian's guarantee) and a non-Chinese citizen holding a valid foreign passport. You need high-school graduation or equivalent, and 70 (or grade C) or above in mathematics, physics, chemistry and biology.",
-            "For English you need TOEFL iBT 70 or above (each section at least 15) or IELTS 6.0 or above (each band at least 5.0). The medical faculty holds an interview, which decides the final admission. You must also be in good health and abide by Chinese law and the university's rules.",
+            "For English you need an English proficiency certificate. The medical faculty holds an interview, which decides the final admission. You must also be in good health and abide by Chinese law and the university's rules.",
         ]],
 
         ['id' => 'documents', 'eyebrow' => 'Step 2', 'h' => 'Prepare your documents', 'p' => [
@@ -38,7 +38,7 @@ return [
             'Recent photograph',
             'Passport copy',
             'Foreigner Physical Examination Form',
-            'English test result (IELTS or TOEFL)',
+            'English proficiency certificate',
         ], 'sub' => [
             ['h' => 'If more is needed', 'p' => ["This is a general list. If the university asks for more, our team will tell you which document is missing and help you prepare it."]],
         ], 'img' => ['src' => 'images/campus3.webp', 'alt' => 'Jilin University building and lawn', 'caption' => 'Jilin University, Changchun.']],
@@ -60,8 +60,8 @@ return [
         ], 'img' => ['src' => 'images/campus5.webp', 'alt' => 'Front view of a Jilin University building', 'caption' => 'Front view of a Jilin University building.']],
     ],
     'faqs' => [
-        ['Which documents do I need?', 'A general list: the online application form, high-school certificate and transcripts, a recent photograph, a passport copy, the Foreigner Physical Examination Form and an English test result (IELTS or TOEFL). The university may ask for more.'],
-        ['Do I need an HSK certificate?', 'HSK is not part of the MBBS entry requirements. The English test result is the language requirement.'],
+        ['Which documents do I need?', 'A general list: the online application form, high-school certificate and transcripts, a recent photograph, a passport copy, the Foreigner Physical Examination Form and an English proficiency certificate. The university may ask for more.'],
+        ['Do I need an HSK certificate?', 'HSK is not part of the MBBS entry requirements. The English proficiency certificate is the language requirement.'],
         ['What is the JW202 form?', 'It is a personal information form from the university, used together with the pre-admission letter when you apply for the X student visa. It must be signed by hand.'],
         ['What is the application fee?', '¥600 for the MBBS. It is non-refundable once processed.'],
         ['When are the intakes?', 'Contact us for the current dates.'],

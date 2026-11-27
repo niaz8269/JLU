@@ -43,7 +43,7 @@
             <div class="ds-card hta-req-card">
                 <h3>English</h3>
                 <ul>
-                    <li>TOEFL iBT 70 or above with at least 15 in each section, or IELTS 6.0 or above with at least 5.0 in each band.</li>
+                    <li>An English proficiency certificate.</li>
                 </ul>
             </div>
             <div class="ds-card hta-req-card">
@@ -95,7 +95,7 @@
                 <li>Recent photograph.</li>
                 <li>Passport copy.</li>
                 <li>Foreigner Physical Examination Form.</li>
-                <li>English test result (IELTS or TOEFL).</li>
+                <li>English proficiency certificate.</li>
             </ul>
             <p style="margin:1rem 0 0">This is a general list. The university may ask for more.</p>
         </div>

@@ -17,14 +17,14 @@ $facts = [
     ['Tuition', '¥36,000 per year'],
     ['Application fee', '¥600 (non-refundable once processed)'],
     ['Hostel', '¥25–35 per day (room upgrades extra)'],
-    ['Entry requirements', 'Age 18 to 30; valid foreign passport; high-school graduation; 70 (or grade C) in mathematics, physics, chemistry and biology; IELTS 6.0+ or TOEFL iBT 70+; medical-faculty interview; good health'],
+    ['Entry requirements', 'Age 18 to 30; valid foreign passport; high-school graduation; 70 (or grade C) in mathematics, physics, chemistry and biology; an English proficiency certificate; medical-faculty interview; good health'],
     ['Intakes', 'Contact us for current intake dates'],
     ['Scholarship', 'Annual scholarship for MBBS students'],
 ];
 
 return [
     'mbbs-at-jilin-university' => [
-        'answer' => 'The MBBS at Jilin University in Changchun is taught in English over six years: five years of study and a one-year clinical internship. Tuition is ¥36,000 a year and the application fee is ¥600. Entry requires age 18 to 30, high-school graduation, 70 (or grade C) in mathematics, physics, chemistry and biology, IELTS 6.0 or TOEFL iBT 70 or above, and an interview run by the medical faculty.',
+        'answer' => 'The MBBS at Jilin University in Changchun is taught in English over six years: five years of study and a one-year clinical internship. Tuition is ¥36,000 a year and the application fee is ¥600. Entry requires age 18 to 30, high-school graduation, 70 (or grade C) in mathematics, physics, chemistry and biology, an English proficiency certificate, and an interview run by the medical faculty.',
         'facts' => $facts,
     ],
     'jilin-university-foundation-program' => [
@@ -51,9 +51,9 @@ return [
         ],
     ],
     'how-to-apply-mbbs-at-jilin-university' => [
-        'answer' => 'The MBBS application at Jilin University has six steps: you check the entry requirements, prepare your documents including an English test result, apply online with scans, receive a pre-admission letter, then apply for an X student visa using that letter and the JW202 form. You then travel to Changchun, register on campus and attend orientation.',
+        'answer' => 'The MBBS application at Jilin University has six steps: you check the entry requirements, prepare your documents including an English proficiency certificate, apply online with scans, receive a pre-admission letter, then apply for an X student visa using that letter and the JW202 form. You then travel to Changchun, register on campus and attend orientation.',
         'facts' => [
-            ['Documents', 'General list: application form, high-school certificate and transcripts, photograph, passport copy, Foreigner Physical Examination Form, English test result'],
+            ['Documents', 'General list: application form, high-school certificate and transcripts, photograph, passport copy, Foreigner Physical Examination Form, English proficiency certificate'],
             ['More documents', 'The university may ask for more'],
             ['Visa', 'X student visa with the JW202 form'],
             ['Application fee', '¥600'],

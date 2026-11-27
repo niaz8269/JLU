@@ -71,7 +71,7 @@ return [
         ['Does the course lead to a degree?', 'No. It is a non-degree course. Contact us to ask which degree programmes suit your level.'],
         ['Is there a registration date for autumn 2027?', 'Contact us for the current date.'],
         ['How much does the course cost?', 'Contact us for the current fee.'],
-        ['Do I need HSK to study the MBBS?', 'HSK is not part of the MBBS entry requirements. The MBBS is taught in English and the English test result is the language requirement.'],
+        ['Do I need HSK to study the MBBS?', 'HSK is not part of the MBBS entry requirements. The MBBS is taught in English and the English proficiency certificate is the language requirement.'],
         ['What HSK level do master\'s programmes require?', 'Chinese-taught master\'s and PhD programmes require HSK 4 with a score of 180 or more.'],
     ],
 ];

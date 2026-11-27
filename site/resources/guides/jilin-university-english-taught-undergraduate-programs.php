@@ -40,7 +40,7 @@ return [
         ], 'link' => ['jilin-university-tuition-fees-all-programs', 'See the full fee guide'], 'img' => ['src' => 'images/campus2.webp', 'alt' => 'A building on the Jilin University campus', 'caption' => 'Jilin University campus.']],
 
         ['id' => 'medical', 'eyebrow' => 'Medical', 'h' => 'MBBS and Stomatology', 'p' => [
-            "The MBBS is a six-year Clinical Medicine degree: five years of study followed by a one-year supervised internship at an affiliated hospital, in the home country or elsewhere, subject to the university's approval. It is run by the College of Basic Medical Sciences, and applicants must be 18 to 30, need an IELTS or TOEFL result and 70 (or grade C) in four science subjects, and are interviewed by the medical faculty.",
+            "The MBBS is a six-year Clinical Medicine degree: five years of study followed by a one-year supervised internship at an affiliated hospital, in the home country or elsewhere, subject to the university's approval. It is run by the College of Basic Medical Sciences, and applicants must be 18 to 30, need an English proficiency certificate and 70 (or grade C) in four science subjects, and are interviewed by the medical faculty.",
             "Stomatology (BDS) lasts five years, four of them academic and one a clinical internship. Tuition is ¥50,000 per year. HSK 4 must be passed before a student can begin an internship in China.",
         ], 'link' => ['mbbs-at-jilin-university', 'Read the MBBS guide'], 'img' => ['src' => 'images/campus3.webp', 'alt' => 'Jilin University building and lawn', 'caption' => 'Jilin University campus.']],
 

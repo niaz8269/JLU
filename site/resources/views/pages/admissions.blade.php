@@ -140,7 +140,7 @@
                                                 <li>A non-Chinese citizen holding a valid foreign passport</li>
                                                 <li>High-school graduation or equivalent</li>
                                                 <li>Mathematics, physics, chemistry and biology at 70 (or grade C) or above</li>
-                                                <li>TOEFL iBT 70 or above with at least 15 in each section, or IELTS 6.0 or above with at least 5.0 in each band</li>
+                                                <li>An English proficiency certificate</li>
                                                 <li>An interview run by the medical faculty, which decides the final admission</li>
                                                 <li>Good health, and abiding by Chinese law and the university's rules</li>
                                                 </ul>
@@ -151,7 +151,7 @@
                                                 <li>Recent photograph</li>
                                                 <li>Passport copy</li>
                                                 <li>Foreigner Physical Examination Form</li>
-                                                <li>English test result (IELTS or TOEFL)</li>
+                                                <li>English proficiency certificate</li>
                                                 <li>This is a general list; the university may ask for more</li>
                                             </ul>
                                     </div>

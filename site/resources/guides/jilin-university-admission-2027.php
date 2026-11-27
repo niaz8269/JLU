@@ -40,7 +40,7 @@ return [
         ], 'img' => ['src' => 'images/campus2.webp', 'alt' => 'A building on the Jilin University campus in Changchun', 'caption' => 'Jilin University campus.']],
 
         ['id' => 'medicine', 'eyebrow' => 'Medicine', 'h' => 'Applying for the MBBS or the Foundation programme', 'p' => [
-            "The MBBS is a six-year English-taught course: five years of study and a one-year supervised internship. Applicants must be 18 to 30, hold a valid foreign passport, have graduated from high school and score 70 (or grade C) or above in mathematics, physics, chemistry and biology. They also need an IELTS or TOEFL result, and an interview with the medical faculty decides the final admission.",
+            "The MBBS is a six-year English-taught course: five years of study and a one-year supervised internship. Applicants must be 18 to 30, hold a valid foreign passport, have graduated from high school and score 70 (or grade C) or above in mathematics, physics, chemistry and biology. They also need an English proficiency certificate, and an interview with the medical faculty decides the final admission.",
             "The one-semester Foundation programme is a separate programme that runs from March to June 2027. Applications for it close on 31 December 2026, and registration on campus is on 1 March 2027. Completing it gives a chance to enter the clinical medicine bachelor, and top scorers are considered for priority MBBS admission.",
         ], 'link' => ['mbbs-eligibility-and-requirements-jilin-university', 'Check the MBBS requirements'], 'img' => ['src' => 'images/campus3.webp', 'alt' => 'Jilin University building and lawn', 'caption' => 'Jilin University campus.']],
 

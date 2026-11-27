@@ -39,7 +39,7 @@ return [
         'A non-Chinese citizen holding a valid foreign passport',
         'High-school graduation or equivalent',
         'Mathematics, physics, chemistry and biology at 70 (or grade C) or above',
-        'TOEFL iBT 70 or above with at least 15 in each section, or IELTS 6.0 or above with at least 5.0 in each band',
+        'An English proficiency certificate',
         'An interview run by the medical faculty, which decides the final admission',
         'Good health, and abiding by Chinese law and the university\'s rules',
     ],
@@ -49,6 +49,6 @@ return [
         'Recent photograph',
         'Passport copy',
         'Foreigner Physical Examination Form',
-        'English test result (IELTS or TOEFL)',
+        'English proficiency certificate',
     ],
 ];
