@@ -1,0 +1,27 @@
+# secrets and local files
+.env
+**/.env
+.env.*
+!.env.example
+# libraries are installed with composer on the server
+site/vendor/
+# local-only material (never published)
+deploy-package/
+jlu-deploy.tar.gz
+source-images/
+_quarantine-xjmu/
+_db-backups/
+_scratch-scripts/
+_watermarked-removed/
+database/university-template.sql
+FACTS.md
+README-SETUP.md
+*.zip
+*.tar.gz
+site/storage/logs/*
+site/storage/framework/cache/data/*
+site/storage/framework/sessions/*
+site/storage/framework/views/*
+site/storage/framework/testing/*
+site/bootstrap/cache/*.php
+site/.phpunit.result.cache
