@@ -11,6 +11,7 @@
     <meta name="description" content="{{ $siteHead['description'] }}">
     <meta name="keywords" content="{{ $siteHead['keywords'] }}">
     <meta name="author" content="Jilin University">
+    <meta name="msvalidate.01" content="0EDF585A2CA7C806591F7B17FE30A63D">
     @if ($siteHead['noindex'])
     <meta name="robots" content="noindex, nofollow">
     @else

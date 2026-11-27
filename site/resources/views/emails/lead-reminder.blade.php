@@ -8,9 +8,10 @@
   @endif
   <p><strong>To complete your application you need</strong></p>
   <ul>
-    <li>your passport and a photo with a white background</li>
-    <li>your school certificates and transcripts</li>
-    <li>a study plan, a physical examination record and a non-criminal record report</li>
+    <li>your passport copy and a recent photograph</li>
+    <li>your Grade 12 certificate and transcript</li>
+    <li>proof of financial capability, a health report and a police clearance certificate</li>
+    <li>your English test result (IELTS or TOEFL)</li>
   </ul>
   <p><a href="{{ $portalUrl }}" style="display: inline-block; background: #0830b8; color: #ffffff; padding: 10px 18px; border-radius: 8px; text-decoration: none; font-weight: bold;">{{ $registered ? 'Continue my application' : 'Start my application' }}</a></p>
   <p>If you have a question about fees, intakes or documents, write to admissions@jlu.cas.moe or reply to this email and our admissions team will help you.</p>
