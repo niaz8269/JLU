@@ -5,18 +5,18 @@
 return [
     'updated' => '2026-11-27',
     'title' => 'Jilin University Foundation Programme 2027: Fees and Dates',
-    'description' => 'Jilin University Foundation (Bridging Medicine) programme: one semester from March 2027, ¥12,000 tuition, age 18–30, documents, steps and deadline.',
+    'description' => 'Jilin University Foundation (Bridging Medicine) programme: 6 months, March to September, course fee ¥31,000–35,500, age 18–30, documents and deadline.',
     'keywords' => 'Jilin University foundation program, Jilin University pre-medical, bridging medicine program, foundation programme China, JLU foundation 2027, pre-medical foundation MBBS',
     'eyebrow' => 'Foundation guide',
     'h1' => 'Jilin University Foundation Programme (Bridging Medicine) 2027',
-    'lead' => 'A one-semester pre-medical programme for students who want to prepare for the MBBS at Jilin University. This guide covers the dates, tuition, age range, documents, curriculum and how the programme connects to the MBBS.',
+    'lead' => 'A six-month pre-medical programme for students who want to prepare for the MBBS at Jilin University. This guide covers the dates, fee, age range, documents, curriculum and how the programme connects to the MBBS.',
     'crumb' => 'Foundation programme',
     'cta' => 'Ask about the Foundation',
     'sections' => [
 
         ['id' => 'overview', 'eyebrow' => 'Overview', 'h' => 'What the Foundation programme is', 'p' => [
-            "The Foundation Program 2027, also called the Bridging Medicine Program, is an English-taught pre-medical programme for international students preparing for Clinical Medicine (the MBBS). It lasts one semester, from March to June 2027 (classes start in early March), and ends with a certificate of completion.",
-            "It is a separate programme from the six-year MBBS, with its own tuition, hostel fees and application deadline. Successful completion gives you a chance to enter the clinical medicine bachelor, and students who finish with top scores are considered for priority admission to the MBBS at Jilin University.",
+            "The Foundation Program 2027, also called the Bridging Medicine Program, is an English-taught pre-medical programme for international students preparing for Clinical Medicine (the MBBS). It lasts six months, from March to September (classes start in early March), and ends with a certificate of completion.",
+            "It is a separate programme from the six-year MBBS, with its own fee and application deadline. Successful completion gives you a chance to enter the clinical medicine bachelor, and students who finish with top scores are considered for priority admission to the MBBS at Jilin University.",
         ], 'img' => ['src' => 'images/campus8.webp', 'alt' => 'Main building of Jilin University', 'caption' => 'Foundation students register on campus in Changchun.']],
 
         ['id' => 'dates', 'eyebrow' => 'Dates', 'h' => 'Key dates', 'p' => [
@@ -27,19 +27,19 @@ return [
             'rows' => [
                 ['Application materials deadline', '31 December 2026'],
                 ['On-campus registration', '1 March 2027'],
-                ['Classes', 'March to June 2027 (one semester)'],
+                ['Classes', 'March to September (6 months)'],
             ],
         ]],
 
-        ['id' => 'fees', 'eyebrow' => 'Money', 'h' => 'Tuition and hostel', 'p' => [
-            "Tuition is ¥12,000 per term. The hostel is a university-town apartment and costs ¥750 to ¥1,500 a month. The fees do not cover personal living expenses, stationery, the dormitory deposit, airfare or insurance. Contact us for the current insurance figure.",
+        ['id' => 'fees', 'eyebrow' => 'Money', 'h' => 'Course fee', 'p' => [
+            "The Foundation course fee is ¥31,000–35,500 for the six-month course, from March to September. Contact us for other costs.",
         ], 'table' => [
-            'caption' => 'Foundation programme charges',
+            'caption' => 'Foundation programme fee',
             'head' => ['Item', 'Amount'],
             'rows' => [
-                ['Tuition', '¥12,000 per term'],
-                ['Hostel', '¥750–1,500 per month'],
-                ['Not covered', 'Personal costs, stationery, dormitory deposit, airfare, insurance'],
+                ['Foundation course fee', '¥31,000–35,500'],
+                ['Length', '6 months, March to September'],
+                ['Other costs', 'Contact us'],
             ],
         ], 'img' => ['src' => 'images/campus3.webp', 'alt' => 'Jilin University building and lawn', 'caption' => 'Jilin University, Changchun.']],
 
@@ -74,8 +74,8 @@ return [
         ], 'img' => ['src' => 'images/campus5.webp', 'alt' => 'Front view of a Jilin University campus building', 'caption' => 'Registration takes place on campus.']],
     ],
     'faqs' => [
-        ['How long is the Foundation programme?', 'One semester, from March to June 2027.'],
-        ['How much does it cost?', 'Tuition is ¥12,000 per term and the hostel is ¥750 to ¥1,500 a month. Personal costs, stationery, the dormitory deposit, airfare and insurance are extra.'],
+        ['How long is the Foundation programme?', 'Six months, from March to September.'],
+        ['How much does it cost?', 'The Foundation course fee is ¥31,000–35,500 for the six-month course. Contact us for other costs.'],
         ['What is the application deadline?', 'Application materials are due by 31 December 2026. Contact us before you apply.'],
         ['What is the age range?', 'Applicants must be 18 to 30 years old, inclusive.'],
         ['Does it lead to the MBBS?', 'Successful completion gives a chance to enter the clinical medicine bachelor, and top scorers are considered for priority MBBS admission. It is not an automatic place.'],

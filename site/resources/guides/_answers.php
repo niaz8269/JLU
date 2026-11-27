@@ -14,49 +14,42 @@ $facts = [
     ['Duration', '6 years: 5 years of study + 1-year clinical internship'],
     ['Teaching language', 'English'],
     ['MOE status', 'On the MOE list of 1 June 2026, 100 seats'],
-    ['Tuition', '¥36,000 per year'],
-    ['Application fee', '¥600 (non-refundable once processed)'],
-    ['Hostel', '¥25–35 per day (room upgrades extra)'],
-    ['Entry requirements', 'Age 18 to 30; valid foreign passport; high-school graduation; 70 (or grade C) in mathematics, physics, chemistry and biology; an English proficiency certificate; medical-faculty interview; good health'],
+    ['Tuition', '¥35,000 per year'],
+    ['Entry requirements', 'Age 18 to 30; valid foreign passport; high-school graduation; 70 (or grade C) in mathematics, physics, chemistry and biology; an English proficiency certificate; medical-faculty interview; good health; a CSCA result'],
     ['Intakes', 'Contact us for current intake dates'],
-    ['Scholarship', 'Annual scholarship for MBBS students'],
+    ['Scholarship', '¥8,000 a year for good-performing students'],
 ];
 
 return [
     'mbbs-at-jilin-university' => [
-        'answer' => 'The MBBS at Jilin University in Changchun is taught in English over six years: five years of study and a one-year clinical internship. Tuition is ¥36,000 a year and the application fee is ¥600. Entry requires age 18 to 30, high-school graduation, 70 (or grade C) in mathematics, physics, chemistry and biology, an English proficiency certificate, and an interview run by the medical faculty.',
+        'answer' => 'The MBBS at Jilin University in Changchun is taught in English over six years: five years of study and a one-year clinical internship. Tuition is ¥35,000 a year. Entry has eight requirements, including age 18 to 30, high-school graduation, an English proficiency certificate, a CSCA result and an interview run by the medical faculty.',
         'facts' => $facts,
     ],
     'jilin-university-foundation-program' => [
-        'answer' => 'The Jilin University Foundation Programme is a one-semester pre-medical course, running from March to June 2027, for students preparing for the MBBS. Tuition is ¥12,000 per term. Applicants should be aged 18 to 30, and application materials are due by 31 December 2026. Registration on campus is on 1 March 2027, and top scorers are considered for priority MBBS admission.',
+        'answer' => 'The Jilin University Foundation Programme is a 6-month pre-medical course, running from March to September, for students preparing for the MBBS. The course fee is ¥31,000–35,500. Applicants should be aged 18 to 30, and application materials are due by 31 December 2026. Registration on campus is on 1 March 2027, and top scorers are considered for priority MBBS admission.',
         'facts' => [
             ['Programme', 'Foundation (Bridging Medicine), pre-medical'],
-            ['Duration', '1 semester, March to June 2027'],
-            ['Tuition', '¥12,000 per term'],
-            ['Hostel', '¥750–1,500 per month'],
+            ['Duration', '6 months, March to September'],
+            ['Course fee', '¥31,000–35,500'],
             ['Age', '18 to 30'],
             ['Application deadline', '31 December 2026'],
             ['Registration', '1 March 2027 on campus'],
         ],
     ],
     'mbbs-fees-at-jilin-university' => [
-        'answer' => 'MBBS tuition at Jilin University is ¥36,000 a year, with a ¥600 application fee and a hostel charge of ¥25 to ¥35 a day. Books, stationery, the dormitory deposit, airfare and personal expenses are extra. Contact us for the current insurance, residence permit, medical examination and living costs and for a total.',
+        'answer' => 'MBBS tuition at Jilin University is ¥35,000 per year. The degree takes six years: five years of study and a one-year clinical internship, taught in English in Changchun. The Foundation course before the MBBS lasts six months, from March to September, and costs ¥31,000–35,500. Contact us for other costs.',
         'facts' => [
-            ['Tuition', '¥36,000 per year'],
-            ['Application fee', '¥600'],
-            ['Hostel', '¥25–35 per day'],
-            ['Foundation tuition', '¥12,000 per term'],
-            ['Refunds', 'Non-refundable once processed'],
-            ['Totals', 'Contact us for the current figure'],
+            ['MBBS tuition', '¥35,000 per year'],
+            ['Foundation course fee (6 months)', '¥31,000–35,500'],
+            ['Other costs', 'Contact us'],
         ],
     ],
     'how-to-apply-mbbs-at-jilin-university' => [
-        'answer' => 'The MBBS application at Jilin University has six steps: you check the entry requirements, prepare your documents including an English proficiency certificate, apply online with scans, receive a pre-admission letter, then apply for an X student visa using that letter and the JW202 form. You then travel to Changchun, register on campus and attend orientation.',
+        'answer' => 'The MBBS application at Jilin University has six steps: you check the entry requirements, prepare your documents including an English proficiency certificate and a CSCA transcript, apply online with scans, receive a pre-admission letter, then apply for an X student visa using that letter and the JW202 form. You then travel to Changchun, register on campus and attend orientation.',
         'facts' => [
-            ['Documents', 'General list: application form, high-school certificate and transcripts, photograph, passport copy, Foreigner Physical Examination Form, English proficiency certificate'],
+            ['Documents', 'General list: application form, high-school certificate and transcripts, photograph, passport copy, Foreigner Physical Examination Form, English proficiency certificate, CSCA transcript'],
             ['More documents', 'The university may ask for more'],
             ['Visa', 'X student visa with the JW202 form'],
-            ['Application fee', '¥600'],
         ],
     ],
     'jilin-university-overview' => [

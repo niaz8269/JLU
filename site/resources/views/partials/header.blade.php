@@ -166,7 +166,7 @@
                 @if ($siteTop['wa_pk'])<a href="https://wa.me/{!! $siteTop['wa_pk_digits'] !!}" target="_blank" rel="noopener noreferrer"> {{ $siteTop['wa_pk'] }} </a>@endif
                 <span class="top-wechat" tabindex="0" aria-label="WeChat: CAS-Edu. Hover or focus to show the QR code">
                     <i class="fa-brands fa-weixin"></i> CAS-Edu
-                    <span class="top-wechat__qr" role="tooltip"><img src="{!! get_absolute_url('images/wechat-qr.jpg') !!}" alt="WeChat QR code" width="180" height="180" loading="lazy"><small>Scan to add us on WeChat</small></span>
+                    <span class="top-wechat__qr" role="tooltip"><img src="{!! get_absolute_url('images/wechat-qr-blue.jpg') !!}" alt="WeChat QR code" width="180" height="180" loading="lazy"><small>Scan to add us on WeChat</small></span>
                 </span>
                 @if ($siteTop['email'])<a href="mailto:{{ $siteTop['email'] }}"><i class="fas fa-envelope"></i> {{ $siteTop['email'] }}</a>@endif
             </div>

@@ -119,9 +119,7 @@
                                     stay in university hostels.
                                 </p>
                                 <ul>
-                                    <li>Hostel rooms for MBBS students at ¥25–35 per day (room upgrades extra).</li>
-                                    <li>Foundation programme hostel at ¥750–1,500 per month.</li>
-                                    <li>Contact us for current hostel availability.</li>
+                                    <li>Contact us for current hostel availability and costs.</li>
                                 </ul>
                             </div>
                             <div class="col-lg-5 about-media">

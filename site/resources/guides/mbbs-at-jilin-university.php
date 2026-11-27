@@ -5,7 +5,7 @@
 return [
     'updated' => '2026-11-27',
     'title' => 'MBBS at Jilin University: Programme Guide for 2027',
-    'description' => 'MBBS at Jilin University in Changchun: 6 years taught in English, ¥36,000 tuition a year, entry conditions, documents, application steps and the 1-year internship.',
+    'description' => 'MBBS at Jilin University in Changchun: 6 years in English, ¥35,000 tuition a year, eight entry requirements, documents, application steps and the internship.',
     'keywords' => 'MBBS at Jilin University, Jilin University MBBS, Jilin University clinical medicine, MBBS in China, English taught MBBS, Changchun MBBS, JLU MBBS',
     'eyebrow' => 'Programme guide',
     'h1' => 'MBBS at Jilin University: Programme Guide',
@@ -22,7 +22,7 @@ return [
         ], 'img' => ['src' => 'images/campus2.webp', 'alt' => 'A building on the Jilin University campus in Changchun', 'caption' => 'Jilin University is based in Changchun, Jilin Province.']],
 
         ['id' => 'facts', 'eyebrow' => 'At a glance', 'h' => 'MBBS facts at a glance', 'p' => [
-            "The table below gathers the main programme details in one place. Where a figure is not fixed yet, the table tells you to contact us.",
+            "The table below gathers the main programme details in one place. Where a detail is not fixed yet, the table tells you to contact us.",
         ], 'table' => [
             'caption' => 'Jilin University MBBS: key details',
             'head' => ['Item', 'Detail'],
@@ -32,11 +32,9 @@ return [
                 ['Language of teaching', 'English'],
                 ['English requirement', 'An English proficiency certificate'],
                 ['Age', '18 to 30 (applicants under 18 need a guardian\'s guarantee)'],
-                ['Tuition', '¥36,000 per year'],
-                ['Application fee', '¥600'],
-                ['Hostel', '¥25–35 per day, room upgrades extra'],
+                ['Tuition', '¥35,000 per year'],
                 ['Intake dates', 'Contact us for the current dates'],
-                ['Scholarship', 'Annual scholarship for MBBS students'],
+                ['Scholarship', '¥8,000 a year for good-performing students'],
             ],
         ]],
 
@@ -46,8 +44,8 @@ return [
         ], 'img' => ['src' => 'images/campus3.webp', 'alt' => 'Jilin University building seen from the front lawn', 'caption' => 'The university has seven campuses.']],
 
         ['id' => 'eligibility', 'eyebrow' => 'Who can apply', 'h' => 'Eligibility', 'p' => [
-            "There are seven entry requirements. You must be 18 to 30 years old (applicants under 18 submit a guardian's guarantee) and be a non-Chinese citizen holding a valid foreign passport. You need high-school graduation or an equivalent qualification, and mathematics, physics, chemistry and biology must each be 70 (or grade C) or above.",
-            "Your English must be shown by an English proficiency certificate. The medical faculty holds an interview, which decides the final admission. You must also be in good health and abide by Chinese law and the university's rules.",
+            "There are eight entry requirements. You must be 18 to 30 years old (applicants under 18 submit a guardian's guarantee) and be a non-Chinese citizen holding a valid foreign passport. You need high-school graduation or an equivalent qualification, and mathematics, physics, chemistry and biology must each be 70 (or grade C) or above.",
+            "Your English must be shown by an English proficiency certificate. The medical faculty holds an interview, which decides the final admission. You must also be in good health and abide by Chinese law and the university's rules. The eighth requirement is a CSCA (China Scholastic Competency Assessment) result.",
             "If you are unsure whether your marks meet the conditions, send us your transcript and we will check it with you. Our eligibility guide covers each requirement in turn.",
         ]],
 
@@ -60,15 +58,15 @@ return [
             'Copy of your passport',
             'Foreigner Physical Examination Form',
             'English proficiency certificate',
+            'CSCA transcript',
         ], 'img' => ['src' => 'images/campus4.webp', 'alt' => 'A campus of Jilin University', 'caption' => 'A Jilin University campus.']],
 
         ['id' => 'costs', 'eyebrow' => 'Money', 'h' => 'What it costs', 'p' => [
-            "Tuition is ¥36,000 a year and the application fee is ¥600. The hostel costs ¥25 to ¥35 a day, with room upgrades billed separately. In the first semester the hostel fee depends on the number of days left in that semester.",
-            "The fees do not cover books, stationery, the dormitory deposit, airfare or personal expenses. Charges are non-refundable once processed. For the insurance premium, the medical examination, the residence permit and the cost of living in Changchun, contact us for the current figures. Our fees guide explains what to check before you pay.",
+            "Tuition is ¥35,000 a year. Contact us for other costs. Our fees guide explains the tuition fee and what to confirm with us before you pay.",
         ], 'link' => ['mbbs-fees-at-jilin-university', 'Read the fees guide']],
 
         ['id' => 'scholarship', 'eyebrow' => 'Scholarship', 'h' => 'Annual scholarship', 'p' => [
-            "The MBBS has an annual scholarship based on academic performance, class behaviour, attendance and sports participation.",
+            "The MBBS scholarship is ¥8,000 a year for good-performing students. It is based on performance in class exams, attendance and class behaviour.",
         ], 'img' => ['src' => 'images/campus5.webp', 'alt' => 'Front view of a Jilin University campus building', 'caption' => 'Front view of a Jilin University building.']],
 
         ['id' => 'steps', 'eyebrow' => 'Process', 'h' => 'How the application works', 'p' => [
@@ -84,9 +82,9 @@ return [
     ],
     'faqs' => [
         ['How long is the MBBS at Jilin University?', 'It is a six-year programme: five years of academic study and a one-year supervised clinical internship.'],
-        ['Is the MBBS taught in English?', 'Yes. The programme is taught in English. You need an English proficiency certificate; HSK is not part of the MBBS entry requirements.'],
-        ['What is the tuition fee?', 'Tuition is ¥36,000 a year. The application fee is ¥600 and the hostel costs ¥25 to ¥35 a day. Books, stationery, the dormitory deposit, airfare and personal expenses are not included.'],
-        ['What are the entry requirements?', 'Age 18 to 30; a valid foreign passport as a non-Chinese citizen; high-school graduation; 70 (or grade C) in mathematics, physics, chemistry and biology; an English proficiency certificate; the medical faculty interview; and good health with respect for Chinese law and university rules.'],
+        ['Is the MBBS taught in English?', 'Yes. The programme is taught in English. You need an English proficiency certificate, and HSK-4 is not required in the first year.'],
+        ['What is the tuition fee?', 'Tuition is ¥35,000 a year. Contact us for other costs.'],
+        ['What are the entry requirements?', 'Eight: age 18 to 30; a valid foreign passport as a non-Chinese citizen; high-school graduation; 70 (or grade C) in mathematics, physics, chemistry and biology; an English proficiency certificate; the medical faculty interview; good health with respect for Chinese law and university rules; and a CSCA (China Scholastic Competency Assessment) result.'],
         ['Where can I do the internship?', 'The internship may be at Jilin University affiliated hospitals, in your home country or elsewhere, subject to the university\'s approval.'],
         ['When are the intakes?', 'Contact us for the current intake dates before you plan travel.'],
         ['Who runs this website?', 'This site offers admissions guidance and application support. Our team helps you with documents, applications and arrival planning.'],

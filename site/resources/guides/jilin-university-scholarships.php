@@ -12,13 +12,13 @@ return [
     'lead' => 'This guide explains the two scholarships at Jilin University, who each one is for, and the dates for 2027.',
     'crumb' => 'Jilin University scholarships',
     'cta' => 'Ask about scholarships',
-    'answer' => "Jilin University has two scholarships for international students. The Chinese Government Scholarship covers an English-taught two-year master's in Environmental Engineering, with applications due by 8 January 2027, and funds tuition, accommodation, a living allowance and medical insurance. MBBS students receive an annual scholarship based on academic performance, class behaviour, attendance and sports participation. Contact us for amounts.",
+    'answer' => "Jilin University has two scholarships for international students. The Chinese Government Scholarship covers an English-taught two-year master's in Environmental Engineering, with applications due by 8 January 2027, and funds tuition, accommodation, a living allowance and medical insurance. The MBBS scholarship is ¥8,000 a year for good-performing students, based on performance in class exams, attendance and class behaviour.",
     'facts' => [
         ['CSC programme for 2027/2028', "Environmental Engineering, English-taught two-year master's"],
         ['CSC deadline', '8 January 2027'],
         ['Preliminary admission notice', 'By 10 March 2027'],
         ['Start', 'About September 2027'],
-        ['MBBS scholarship', 'Annual scholarship; contact us for the amount'],
+        ['MBBS scholarship', '¥8,000 a year for good-performing students'],
         ['Application fee (CSC programme)', '¥600'],
     ],
     'sections' => [
@@ -31,7 +31,7 @@ return [
             'head' => ['Scholarship', 'For', 'What it covers'],
             'rows' => [
                 ['Chinese Government Scholarship, Environmental Engineering', "Experienced professionals applying for a master's", 'Tuition, on-campus accommodation, living allowance, comprehensive medical insurance'],
-                ['MBBS annual scholarship', 'MBBS students', 'Contact us for the amount'],
+                ['MBBS annual scholarship', 'Good-performing MBBS students', '¥8,000 a year'],
             ],
         ], 'img' => ['src' => 'images/campus2.webp', 'alt' => 'A building on the Jilin University campus', 'caption' => 'Jilin University campus.']],
 
@@ -64,15 +64,14 @@ return [
         ], 'link' => ['jilin-university-masters-and-phd-for-international-students', "See the master's and PhD guide"], 'img' => ['src' => 'images/campus5.webp', 'alt' => 'Front view of a Jilin University building', 'caption' => 'Jilin University campus.']],
 
         ['id' => 'mbbs-merit', 'eyebrow' => 'MBBS', 'h' => 'The MBBS annual scholarship', 'p' => [
-            "The MBBS has an annual scholarship based on academic performance, class behaviour, attendance and sports participation.",
-            "Contact us for the current amount.",
+            "The MBBS scholarship is ¥8,000 a year for good-performing students. It is based on performance in class exams, attendance and class behaviour.",
         ], 'link' => ['jilin-university-tuition-fees-all-programs', 'See all tuition fees'], 'img' => ['src' => 'images/campus10.webp', 'alt' => 'A view of Changchun city', 'caption' => 'Changchun.']],
     ],
     'faqs' => [
         ['Does Jilin University offer a CSC scholarship?', "Yes. For 2027/2028 there is an English-taught two-year master's in Environmental Engineering. Other excellence programmes exist in Microbiology and Pharmacology."],
         ['What is the CSC deadline for Environmental Engineering?', 'Applications are due by 8 January 2027, and a preliminary admission notice follows by 10 March 2027.'],
         ['Can a fresh graduate apply for the Environmental Engineering scholarship?', 'The programme requires a bachelor\'s degree or above plus at least three years of work experience in one of four categories, so applicants without that experience do not qualify.'],
-        ['Is there a scholarship for MBBS students?', 'Yes, an annual scholarship based on academic performance, class behaviour, attendance and sports participation. Contact us for the amount.'],
+        ['Is there a scholarship for MBBS students?', 'Yes. The MBBS scholarship is ¥8,000 a year for good-performing students, based on performance in class exams, attendance and class behaviour.'],
         ['What does the CSC scholarship cover?', 'Tuition, on-campus accommodation, a living allowance and comprehensive medical insurance.'],
         ['Is there an application fee?', 'The Environmental Engineering master\'s carries a ¥600 application fee.'],
         ['Is there a scholarship for the Foundation programme?', 'Contact us to confirm the current position.'],

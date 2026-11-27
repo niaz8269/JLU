@@ -12,9 +12,9 @@ return [
     'lead' => "Jilin University offers a range of English-taught bachelor's degrees as well as 35 Chinese-taught majors for international students. This guide lists each programme, its length and its tuition, and explains how the entry conditions differ.",
     'crumb' => "English-taught bachelor's programmes",
     'cta' => 'Ask about a bachelor programme',
-    'answer' => "Jilin University teaches seven English-taught bachelor's programmes with tuition listed: MBBS (¥36,000), Stomatology (¥50,000), Pharmacy and Clinical Pharmacy (¥28,000), Computer Sciences (¥25,000), and Mechanical and Transportation Engineering (¥23,000). Law, Nursing and Automotive Engineering are also taught in English. Chinese-taught majors cost ¥19,000 to ¥25,000. All fees are per academic year.",
+    'answer' => "Jilin University teaches seven English-taught bachelor's programmes with tuition listed: MBBS (¥35,000), Stomatology (¥50,000), Pharmacy and Clinical Pharmacy (¥28,000), Computer Sciences (¥25,000), and Mechanical and Transportation Engineering (¥23,000). Law, Nursing and Automotive Engineering are also taught in English. Chinese-taught majors cost ¥19,000 to ¥25,000. All fees are per academic year.",
     'facts' => [
-        ['MBBS', '6 years, ¥36,000 per year'],
+        ['MBBS', '6 years, ¥35,000 per year'],
         ['Stomatology (BDS)', '5 years, ¥50,000 per year'],
         ['Pharmacy / Clinical Pharmacy', '4 / 5 years, ¥28,000 per year'],
         ['Computer Sciences', '4 years, ¥25,000 per year'],
@@ -29,7 +29,7 @@ return [
             'caption' => "English-taught bachelor's programmes",
             'head' => ['Programme', 'Length', 'Tuition per year'],
             'rows' => [
-                ['MBBS (Clinical Medicine)', '6 years (5 + 1 internship)', '¥36,000'],
+                ['MBBS (Clinical Medicine)', '6 years (5 + 1 internship)', '¥35,000'],
                 ['Stomatology (BDS)', '5 years (4 + 1 clinical internship)', '¥50,000'],
                 ['Pharmacy', '4 years', '¥28,000'],
                 ['Clinical Pharmacy', '5 years', '¥28,000'],
@@ -40,7 +40,7 @@ return [
         ], 'link' => ['jilin-university-tuition-fees-all-programs', 'See the full fee guide'], 'img' => ['src' => 'images/campus2.webp', 'alt' => 'A building on the Jilin University campus', 'caption' => 'Jilin University campus.']],
 
         ['id' => 'medical', 'eyebrow' => 'Medical', 'h' => 'MBBS and Stomatology', 'p' => [
-            "The MBBS is a six-year Clinical Medicine degree: five years of study followed by a one-year supervised internship at an affiliated hospital, in the home country or elsewhere, subject to the university's approval. It is run by the College of Basic Medical Sciences, and applicants must be 18 to 30, need an English proficiency certificate and 70 (or grade C) in four science subjects, and are interviewed by the medical faculty.",
+            "The MBBS is a six-year Clinical Medicine degree: five years of study followed by a one-year supervised internship at an affiliated hospital, in the home country or elsewhere, subject to the university's approval. It is run by the College of Basic Medical Sciences, and applicants must be 18 to 30, need an English proficiency certificate, a CSCA result and 70 (or grade C) in four science subjects, and are interviewed by the medical faculty.",
             "Stomatology (BDS) lasts five years, four of them academic and one a clinical internship. Tuition is ¥50,000 per year. HSK 4 must be passed before a student can begin an internship in China.",
         ], 'link' => ['mbbs-at-jilin-university', 'Read the MBBS guide'], 'img' => ['src' => 'images/campus3.webp', 'alt' => 'Jilin University building and lawn', 'caption' => 'Jilin University campus.']],
 
@@ -63,7 +63,7 @@ return [
     ],
     'faqs' => [
         ['Which bachelor programmes are taught in English?', 'MBBS, Stomatology (BDS), Pharmacy, Clinical Pharmacy, Computer Sciences, Mechanical Engineering, Transportation Engineering, Law, Nursing and Automotive Engineering.'],
-        ['How much do the English-taught programmes cost?', 'From ¥23,000 per year for Mechanical and Transportation Engineering to ¥50,000 for Stomatology. The MBBS is ¥36,000.'],
+        ['How much do the English-taught programmes cost?', 'From ¥23,000 per year for Mechanical and Transportation Engineering to ¥50,000 for Stomatology. The MBBS is ¥35,000.'],
         ['Is the Transportation Engineering course fully in English?', 'Yes, it is taught 100% in English.'],
         ['Do I need HSK for the BDS?', 'HSK 4 must be passed before an internship in China.'],
         ['How long is the Clinical Pharmacy programme?', 'Five years, compared with four years for Pharmacy.'],

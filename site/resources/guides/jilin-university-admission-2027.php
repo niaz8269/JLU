@@ -40,8 +40,8 @@ return [
         ], 'img' => ['src' => 'images/campus2.webp', 'alt' => 'A building on the Jilin University campus in Changchun', 'caption' => 'Jilin University campus.']],
 
         ['id' => 'medicine', 'eyebrow' => 'Medicine', 'h' => 'Applying for the MBBS or the Foundation programme', 'p' => [
-            "The MBBS is a six-year English-taught course: five years of study and a one-year supervised internship. Applicants must be 18 to 30, hold a valid foreign passport, have graduated from high school and score 70 (or grade C) or above in mathematics, physics, chemistry and biology. They also need an English proficiency certificate, and an interview with the medical faculty decides the final admission.",
-            "The one-semester Foundation programme is a separate programme that runs from March to June 2027. Applications for it close on 31 December 2026, and registration on campus is on 1 March 2027. Completing it gives a chance to enter the clinical medicine bachelor, and top scorers are considered for priority MBBS admission.",
+            "The MBBS is a six-year English-taught course: five years of study and a one-year supervised internship. Applicants must be 18 to 30, hold a valid foreign passport, have graduated from high school and score 70 (or grade C) or above in mathematics, physics, chemistry and biology. They also need an English proficiency certificate and a CSCA (China Scholastic Competency Assessment) result, and an interview with the medical faculty decides the final admission.",
+            "The Foundation programme is a separate six-month programme that runs from March to September. Its fee is ¥31,000–35,500. Applications for it close on 31 December 2026, and registration on campus is on 1 March 2027. Completing it gives a chance to enter the clinical medicine bachelor, and top scorers are considered for priority MBBS admission.",
         ], 'link' => ['mbbs-eligibility-and-requirements-jilin-university', 'Check the MBBS requirements'], 'img' => ['src' => 'images/campus3.webp', 'alt' => 'Jilin University building and lawn', 'caption' => 'Jilin University campus.']],
 
         ['id' => 'other-bachelors', 'eyebrow' => 'Bachelor', 'h' => "Other bachelor's programmes", 'p' => [
@@ -71,10 +71,10 @@ return [
     ],
     'faqs' => [
         ['When can I apply to Jilin University for 2027?', "It depends on the programme. The Foundation programme and the spring Chinese course close on 31 December 2026, the Environmental Engineering master's on 8 January 2027, and master's and PhD applications open in December 2026."],
-        ['What is the application fee?', "The MBBS and the Environmental Engineering master's each carry a ¥600 application fee. Contact us for the fee for other programmes."],
-        ['Do I need HSK to apply?', "HSK is not part of the MBBS entry requirements. Chinese-taught master's and PhD programmes ask for HSK 4 with 180 or more, and Chinese-taught bachelor's programmes set a level per programme."],
+        ['What is the application fee?', "The Environmental Engineering master's carries a ¥600 application fee. For other costs, contact us."],
+        ['Do I need HSK to apply?', "HSK-4 is not required in the first year of the MBBS. Chinese-taught master's and PhD programmes ask for HSK 4 with 180 or more, and Chinese-taught bachelor's programmes set a level per programme."],
         ['Is there an age limit?', "MBBS, Foundation and Chinese-taught bachelor's applicants must be 18 to 30, master's applicants under 40, PhD applicants under 55 and Chinese language applicants 18 to 60."],
         ['What are the MBBS intake dates?', 'Contact us for the current intake dates.'],
-        ['Which documents do I need first?', 'Contact us for the document list of the programme you want. The general MBBS document list is in the MBBS application guide.'],
+        ['Which documents do I need first?', 'Contact us for the document list of the programme you want. The general MBBS document list, which includes a CSCA transcript, is in the MBBS application guide.'],
     ],
 ];

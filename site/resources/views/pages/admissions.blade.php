@@ -143,6 +143,7 @@
                                                 <li>An English proficiency certificate</li>
                                                 <li>An interview run by the medical faculty, which decides the final admission</li>
                                                 <li>Good health, and abiding by Chinese law and the university's rules</li>
+                                                <li>A CSCA (China Scholastic Competency Assessment) result</li>
                                                 </ul>
                                                 <h6 class="mt-3">Documents to prepare</h6>
                                                 <ul>
@@ -152,6 +153,7 @@
                                                 <li>Passport copy</li>
                                                 <li>Foreigner Physical Examination Form</li>
                                                 <li>English proficiency certificate</li>
+                                                <li>CSCA transcript</li>
                                                 <li>This is a general list; the university may ask for more</li>
                                             </ul>
                                     </div>
@@ -227,7 +229,7 @@
                                         <div class="step-number">3</div>
                                         <div class="step-content">
                                             <h6>Apply Online</h6>
-                                            <p>Complete the online application and upload scans of your documents. The MBBS application fee is ¥600 and is non-refundable once processed.</p>
+                                            <p>Complete the online application and upload scans of your documents.</p>
                                         </div>
                                     </div>
 
@@ -314,7 +316,7 @@
                                                     <div class="timeline-date">1 March 2027</div>
                                                     <div class="timeline-content">
                                                         <h6>On-campus Registration</h6>
-                                                        <p>The one-semester programme runs from March to June 2027</p>
+                                                        <p>The 6-month programme runs from March to September</p>
                                                     </div>
                                                 </div>
                                             </div>
@@ -358,9 +360,7 @@
                                                         <tr><th>Item</th><th>Amount (¥)</th></tr>
                                                     </thead>
                                                     <tbody>
-                                                        <tr><td>Tuition</td><td>36,000 per year</td></tr>
-                                                        <tr><td>Application fee</td><td>600</td></tr>
-                                                        <tr><td>Hostel</td><td>25–35 per day (room upgrades extra)</td></tr>
+                                                        <tr><td>Tuition</td><td>35,000 per year</td></tr>
                                                     </tbody>
                                                 </table>
                                             </div>
@@ -374,21 +374,14 @@
                                                         <tr><th>Item</th><th>Amount (¥)</th></tr>
                                                     </thead>
                                                     <tbody>
-                                                        <tr><td>Tuition</td><td>12,000 per term</td></tr>
-                                                        <tr><td>Hostel</td><td>750–1,500 per month</td></tr>
+                                                        <tr><td>Foundation course fee (6 months, March to September)</td><td>31,000–35,500</td></tr>
                                                     </tbody>
                                                 </table>
                                             </div>
                                     </div>
 
                                     <div class="additional-fees mt-4">
-                                        <h6><i class="fas fa-receipt text-warning me-2"></i>Not Included:</h6>
-                                        <ul>
-                                            <li>Books, stationery, dormitory deposit, airfare and personal living costs</li>
-                                            <li>Insurance (Foundation programme)</li>
-                                            <li>Insurance, the medical examination and the residence permit: contact us for the current figures</li>
-                                        </ul>
-                                        <p class="mt-2 mb-0">Charges are non-refundable once processed.</p>
+                                        <p class="mb-0">Contact us for other costs.</p>
                                     </div>
                                 </div>
                             </div>

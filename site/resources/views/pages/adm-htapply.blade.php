@@ -44,6 +44,7 @@
                 <h3>English</h3>
                 <ul>
                     <li>An English proficiency certificate.</li>
+                    <li>A CSCA (China Scholastic Competency Assessment) result.</li>
                 </ul>
             </div>
             <div class="ds-card hta-req-card">

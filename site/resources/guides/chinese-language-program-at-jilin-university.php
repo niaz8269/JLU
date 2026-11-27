@@ -52,7 +52,7 @@ return [
 
         ['id' => 'hsk', 'eyebrow' => 'HSK', 'h' => 'Where HSK is needed', 'p' => [
             "HSK is the Chinese proficiency test, and it matters in several places at Jilin University. Chinese-taught master's and PhD programmes require HSK 4 with a score of 180 or more. Chinese-taught bachelor's programmes set an HSK level for each programme. Stomatology (BDS) students must pass HSK 4 before an internship in China.",
-            "HSK is not part of the MBBS entry requirements.",
+            "HSK-4 is not required in the first year of the MBBS.",
         ], 'link' => ['jilin-university-masters-and-phd-for-international-students', "Read the master's and PhD guide"], 'img' => ['src' => 'images/campus5.webp', 'alt' => 'Front view of a Jilin University building', 'caption' => 'Jilin University campus.']],
 
         ['id' => 'foundation', 'eyebrow' => 'Foundation', 'h' => 'Chinese inside the Foundation programme', 'p' => [
@@ -71,7 +71,7 @@ return [
         ['Does the course lead to a degree?', 'No. It is a non-degree course. Contact us to ask which degree programmes suit your level.'],
         ['Is there a registration date for autumn 2027?', 'Contact us for the current date.'],
         ['How much does the course cost?', 'Contact us for the current fee.'],
-        ['Do I need HSK to study the MBBS?', 'HSK is not part of the MBBS entry requirements. The MBBS is taught in English and the English proficiency certificate is the language requirement.'],
+        ['Do I need HSK to study the MBBS?', 'HSK-4 is not required in the first year of the MBBS. The MBBS is taught in English and the English proficiency certificate is the language requirement.'],
         ['What HSK level do master\'s programmes require?', 'Chinese-taught master\'s and PhD programmes require HSK 4 with a score of 180 or more.'],
     ],
 ];

@@ -24,7 +24,7 @@
                 <div class="col-md-4"><label class="form-label">Language</label>
                     <input type="text" name="language" class="form-control" placeholder="English" value="{{ $edit['language'] ?? '' }}"></div>
                 <div class="col-md-4"><label class="form-label">Tuition</label>
-                    <input type="text" name="tuition" class="form-control" placeholder="e.g. ¥36,000 / year" value="{{ $edit['tuition'] ?? '' }}"></div>
+                    <input type="text" name="tuition" class="form-control" placeholder="e.g. ¥35,000 / year" value="{{ $edit['tuition'] ?? '' }}"></div>
                 <div class="col-12"><label class="form-label">Description</label>
                     <textarea name="description" class="form-control" rows="4">{{ $edit['description'] ?? '' }}</textarea></div>
                 <div class="col-md-3"><label class="form-label">Sort order</label>

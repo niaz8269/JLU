@@ -22,7 +22,7 @@
     <div class="container">
         <span class="ds-eyebrow" data-i18n="scholarships.available_heading">Available Scholarships</span>
         <h2 class="ds-title">Annual scholarship for MBBS students</h2>
-        <p class="ds-lead" data-i18n="scholarships.available_desc">The MBBS has an annual scholarship based on academic performance, class behaviour, attendance and sports participation. Contact us for current information.</p>
+        <p class="ds-lead" data-i18n="scholarships.available_desc">The MBBS scholarship is ¥8,000 a year for good-performing students, based on performance in class exams, attendance and class behaviour.</p>
     </div>
 </section>
 

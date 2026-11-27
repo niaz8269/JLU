@@ -28,10 +28,7 @@ return [
         'caption' => 'MBBS fees at Jilin University',
         'head' => ['Item', 'Amount'],
         'rows' => [
-            ['Tuition fee', '¥36,000 per year'],
-            ['Application fee (non-refundable once processed)', '¥600'],
-            ['Hostel', '¥25–35 per day (room upgrades extra)'],
-            ['Not covered', 'Books, stationery, dormitory deposit, airfare, personal expenses'],
+            ['Tuition fee', '¥35,000 per year'],
         ],
     ],
     'requirements' => [
@@ -42,6 +39,7 @@ return [
         'An English proficiency certificate',
         'An interview run by the medical faculty, which decides the final admission',
         'Good health, and abiding by Chinese law and the university\'s rules',
+        'A CSCA (China Scholastic Competency Assessment) result',
     ],
     'documents' => [
         'Online application form',
@@ -50,5 +48,6 @@ return [
         'Passport copy',
         'Foreigner Physical Examination Form',
         'English proficiency certificate',
+        'CSCA transcript',
     ],
 ];

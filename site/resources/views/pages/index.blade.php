@@ -340,9 +340,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     </div>
                     <table class="home-fee-table">
                         <tbody>
-                            <tr><th>Tuition</th><td>¥36,000/yr</td></tr>
-                            <tr><th>Application fee</th><td>¥600</td></tr>
-                            <tr><th>Hostel</th><td>¥25–35/day</td></tr>
+                            <tr><th>Tuition</th><td>¥35,000 per year</td></tr>
                         </tbody>
                     </table>
                 </div>

@@ -18,7 +18,7 @@
     <div class="container">
         <span class="ds-eyebrow" style="color:#cfdcff">Fee Structure</span>
         <h1>MBBS Fees in China at Jilin University</h1>
-        <p>Tuition, application fee and hostel charges for the English-taught MBBS at Jilin University, plus the Foundation (Pre-Medical) programme.</p>
+        <p>The MBBS tuition fee and the Foundation (Pre-Medical) course fee at Jilin University.</p>
         <div class="home-hero__trust">
             <span class="ds-pill"><i class="fas fa-check-circle"></i> Fees listed in RMB</span>
             <span class="ds-pill"><i class="fas fa-check-circle"></i> Tuition charged per year</span>
@@ -53,7 +53,7 @@
         <div class="ds-section-head">
             <span class="ds-eyebrow">Tuition &amp; Charges</span>
             <h2 class="ds-title">JLU fee breakdown (in RMB ¥)</h2>
-            <p class="ds-lead">Charges are non-refundable once processed. Fees do not cover books, stationery, dorm deposit, airfare or personal costs.</p>
+            <p class="ds-lead">MBBS tuition is charged per year. Contact us for other costs.</p>
         </div>
         <div class="row g-4">
             <div class="col-lg-6">
@@ -64,9 +64,7 @@
                     </div>
                     <table class="fee-table">
                         <tbody>
-                            <tr><th>Tuition fee</th><td>¥36,000 per year</td></tr>
-                            <tr><th>Application fee</th><td>¥600</td></tr>
-                            <tr><th>Hostel</th><td>¥25–35 per day (room upgrades extra)</td></tr>
+                            <tr><th>Tuition fee</th><td>¥35,000 per year</td></tr>
                         </tbody>
                     </table>
                 </div>
@@ -75,13 +73,11 @@
                 <div class="fee-table-card">
                     <div class="fee-table-card__head">
                         <h3>Foundation (Pre-Medical) Programme</h3>
-                        <span class="tag">1 semester</span>
+                        <span class="tag">6 months, March to September</span>
                     </div>
                     <table class="fee-table">
                         <tbody>
-                            <tr><th>Tuition fee</th><td>¥12,000 per term</td></tr>
-                            <tr><th>Hostel</th><td>¥750–1,500 per month</td></tr>
-                            <tr><th>Not included</th><td>Personal living costs, stationery, dormitory deposit, airfare, insurance</td></tr>
+                            <tr><th>Foundation course fee</th><td>¥31,000–35,500</td></tr>
                         </tbody>
                     </table>
                 </div>
@@ -97,14 +93,14 @@
             <div class="col-lg-6">
                 <span class="ds-eyebrow">Other costs</span>
                 <h2 class="ds-title">Other costs to confirm</h2>
-                <p class="ds-lead mb-4">Contact us for the current figures for insurance, the medical examination, the residence permit, a first-year total, a six-year total and the cost of living in Changchun.</p>
+                <p class="ds-lead mb-4">Contact us for other costs.</p>
                 <a href="{{ get_absolute_url('contact') }}" class="ds-btn ds-btn--primary">Contact us for current fees and intake dates</a>
             </div>
             <div class="col-lg-6">
                 <div class="ds-card">
                     <div class="ds-icon-badge ds-icon-badge--navy"><i class="fas fa-hand-holding-usd"></i></div>
                     <h3>Annual scholarship</h3>
-                    <p>The MBBS has an annual scholarship based on academic performance, class behaviour, attendance and sports participation.
+                    <p>The MBBS scholarship is ¥8,000 a year for good-performing students, based on performance in class exams, attendance and class behaviour.
                     <a href="{{ get_absolute_url('scholarships') }}">See scholarships →</a></p>
                 </div>
             </div>

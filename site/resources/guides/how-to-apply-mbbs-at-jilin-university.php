@@ -26,8 +26,8 @@ return [
         ], 'img' => ['src' => 'images/campus2.webp', 'alt' => 'A building on the Jilin University campus', 'caption' => 'You register on campus in Changchun.']],
 
         ['id' => 'eligibility', 'eyebrow' => 'Step 1', 'h' => 'Check the entry requirements', 'p' => [
-            "There are seven entry requirements. You must be 18 to 30 years old (applicants under 18 submit a guardian's guarantee) and a non-Chinese citizen holding a valid foreign passport. You need high-school graduation or equivalent, and 70 (or grade C) or above in mathematics, physics, chemistry and biology.",
-            "For English you need an English proficiency certificate. The medical faculty holds an interview, which decides the final admission. You must also be in good health and abide by Chinese law and the university's rules.",
+            "There are eight entry requirements. You must be 18 to 30 years old (applicants under 18 submit a guardian's guarantee) and a non-Chinese citizen holding a valid foreign passport. You need high-school graduation or equivalent, and 70 (or grade C) or above in mathematics, physics, chemistry and biology.",
+            "For English you need an English proficiency certificate. The medical faculty holds an interview, which decides the final admission. You must also be in good health and abide by Chinese law and the university's rules. The eighth requirement is a CSCA (China Scholastic Competency Assessment) result.",
         ]],
 
         ['id' => 'documents', 'eyebrow' => 'Step 2', 'h' => 'Prepare your documents', 'p' => [
@@ -39,6 +39,7 @@ return [
             'Passport copy',
             'Foreigner Physical Examination Form',
             'English proficiency certificate',
+            'CSCA transcript',
         ], 'sub' => [
             ['h' => 'If more is needed', 'p' => ["This is a general list. If the university asks for more, our team will tell you which document is missing and help you prepare it."]],
         ], 'img' => ['src' => 'images/campus3.webp', 'alt' => 'Jilin University building and lawn', 'caption' => 'Jilin University, Changchun.']],
@@ -48,7 +49,7 @@ return [
         ]],
 
         ['id' => 'letter', 'eyebrow' => 'Step 4', 'h' => 'The pre-admission letter and fees', 'p' => [
-            "If your application is accepted you receive a pre-admission letter. Pay the fees promptly after it arrives. Charges are non-refundable once processed, so contact us to check the amounts before you pay.",
+            "If your application is accepted you receive a pre-admission letter. Pay the fees promptly after it arrives. Contact us to check the amounts before you pay. MBBS tuition is ¥35,000 per year.",
         ], 'img' => ['src' => 'images/campus4.webp', 'alt' => 'A campus of Jilin University', 'caption' => 'A Jilin University campus.']],
 
         ['id' => 'visa', 'eyebrow' => 'Step 5', 'h' => 'The X student visa and the JW202 form', 'p' => [
@@ -60,10 +61,10 @@ return [
         ], 'img' => ['src' => 'images/campus5.webp', 'alt' => 'Front view of a Jilin University building', 'caption' => 'Front view of a Jilin University building.']],
     ],
     'faqs' => [
-        ['Which documents do I need?', 'A general list: the online application form, high-school certificate and transcripts, a recent photograph, a passport copy, the Foreigner Physical Examination Form and an English proficiency certificate. The university may ask for more.'],
-        ['Do I need an HSK certificate?', 'HSK is not part of the MBBS entry requirements. The English proficiency certificate is the language requirement.'],
+        ['Which documents do I need?', 'A general list: the online application form, high-school certificate and transcripts, a recent photograph, a passport copy, the Foreigner Physical Examination Form, an English proficiency certificate and a CSCA transcript. The university may ask for more.'],
+        ['Do I need an HSK certificate?', 'HSK-4 is not required in the first year. The English proficiency certificate is the language requirement.'],
         ['What is the JW202 form?', 'It is a personal information form from the university, used together with the pre-admission letter when you apply for the X student visa. It must be signed by hand.'],
-        ['What is the application fee?', '¥600 for the MBBS. It is non-refundable once processed.'],
+        ['What does the MBBS cost?', 'MBBS tuition is ¥35,000 per year. Contact us for other costs.'],
         ['When are the intakes?', 'Contact us for the current dates.'],
         ['Can you help with the application?', 'We help you prepare your application. You apply online with your scans.'],
     ],
