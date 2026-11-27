@@ -594,3 +594,18 @@ document.addEventListener('DOMContentLoaded', function () {
         dd.addEventListener('mouseleave', function () { if (isDesktop()) { timer = setTimeout(function () { inst.hide(); }, 200); } });
     });
 });
+
+
+/* Measure the header rows once per page so the see-through header lines up with every hero banner */
+(function () {
+    function setHeaderVars() {
+        var th = document.querySelector('.top-header'), bb = document.querySelector('.brand-bar'), nv = document.querySelector('.main-navbar');
+        if (th) document.body.style.setProperty('--th-h', th.offsetHeight + 'px');
+        if (bb && !bb.classList.contains('fixed')) document.body.style.setProperty('--bb-h', bb.offsetHeight + 'px');
+        if (nv && getComputedStyle(nv).position !== 'static') document.body.style.setProperty('--nav-h', nv.offsetHeight + 'px');
+    }
+    setHeaderVars();
+    document.addEventListener('DOMContentLoaded', setHeaderVars);
+    window.addEventListener('load', setHeaderVars);
+    window.addEventListener('resize', setHeaderVars);
+})();

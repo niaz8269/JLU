@@ -1427,3 +1427,27 @@ iframe[src=""] { display: none !important; }
 .top-wechat__qr small { display: block; font-size: .72rem; color: #4a5a6b; }
 .top-wechat:hover .top-wechat__qr, .top-wechat:focus .top-wechat__qr, .top-wechat:focus-within .top-wechat__qr { opacity: 1; visibility: visible; transform: translateX(-50%) translateY(0); }
 @media (max-width: 767.98px) { .top-wechat__qr { left: auto; right: 0; transform: translateY(6px); } .top-wechat:hover .top-wechat__qr, .top-wechat:focus .top-wechat__qr { transform: translateY(0); } .top-wechat__qr::before { left: auto; right: 24px; transform: rotate(45deg); } }
+
+
+/* ===== Same header on every page: transparent logo + menu over the hero banner (like the home page) ===== */
+body:has(.about-hero, .adm-hero, .bp-hero, .blog-hero, .contact-hero, .downloads-hero, .ev-hero, .events-hero, .fees-hero, .gallery-hero, .hta-hero, .legal-hero, .mbbs-hero, .partner-hero, .prog-hero, .schol-hero, .support-hero) .brand-bar:not(.fixed) {
+    position: absolute; top: var(--th-h, 40px); left: 0; right: 0; width: 100%;
+    background: transparent; box-shadow: none; z-index: 40;
+}
+body:has(.about-hero, .adm-hero, .bp-hero, .blog-hero, .contact-hero, .downloads-hero, .ev-hero, .events-hero, .fees-hero, .gallery-hero, .hta-hero, .legal-hero, .mbbs-hero, .partner-hero, .prog-hero, .schol-hero, .support-hero) .brand-bar:not(.fixed) .logo img { filter: drop-shadow(0 0 2px #fff) drop-shadow(0 0 5px rgba(255,255,255,.95)) drop-shadow(0 0 12px rgba(255,255,255,.7)); }
+body:has(.about-hero, .adm-hero, .bp-hero, .blog-hero, .contact-hero, .downloads-hero, .ev-hero, .events-hero, .fees-hero, .gallery-hero, .hta-hero, .legal-hero, .mbbs-hero, .partner-hero, .prog-hero, .schol-hero, .support-hero) .main-navbar {
+    position: absolute; top: calc(var(--th-h, 40px) + var(--bb-h, 86px)); left: 0; right: 0; width: 100%;
+    background: transparent; box-shadow: none; border-top: 0; z-index: 30;
+}
+body:has(.about-hero, .adm-hero, .bp-hero, .blog-hero, .contact-hero, .downloads-hero, .ev-hero, .events-hero, .fees-hero, .gallery-hero, .hta-hero, .legal-hero, .mbbs-hero, .partner-hero, .prog-hero, .schol-hero, .support-hero) .main-navbar .nav-links a { color: #fff !important; text-shadow: 0 1px 6px rgba(0,0,0,.4); }
+body:has(.about-hero, .adm-hero, .bp-hero, .blog-hero, .contact-hero, .downloads-hero, .ev-hero, .events-hero, .fees-hero, .gallery-hero, .hta-hero, .legal-hero, .mbbs-hero, .partner-hero, .prog-hero, .schol-hero, .support-hero) .main-navbar .nav-links .nav-dd-menu a { color: #1f2d3d !important; text-shadow: none; }
+body:has(.about-hero, .adm-hero, .bp-hero, .blog-hero, .contact-hero, .downloads-hero, .ev-hero, .events-hero, .fees-hero, .gallery-hero, .hta-hero, .legal-hero, .mbbs-hero, .partner-hero, .prog-hero, .schol-hero, .support-hero) .main-navbar .nav-links .nav-dd-menu a:hover { color: var(--primary-color) !important; }
+body:has(.about-hero, .adm-hero, .bp-hero, .blog-hero, .contact-hero, .downloads-hero, .ev-hero, .events-hero, .fees-hero, .gallery-hero, .hta-hero, .legal-hero, .mbbs-hero, .partner-hero, .prog-hero, .schol-hero, .support-hero) .brand-bar:not(.fixed) .jlu-lang-toggle, body:has(.about-hero, .adm-hero, .bp-hero, .blog-hero, .contact-hero, .downloads-hero, .ev-hero, .events-hero, .fees-hero, .gallery-hero, .hta-hero, .legal-hero, .mbbs-hero, .partner-hero, .prog-hero, .schol-hero, .support-hero) .brand-bar:not(.fixed) .jlu-lang-btn { color: #fff; border-color: rgba(255,255,255,.55); }
+:is(.about-hero, .adm-hero, .bp-hero, .blog-hero, .contact-hero, .downloads-hero, .ev-hero, .events-hero, .fees-hero, .gallery-hero, .hta-hero, .legal-hero, .mbbs-hero, .partner-hero, .prog-hero, .schol-hero, .support-hero) {
+    padding-top: calc(var(--th-h, 40px) + var(--bb-h, 86px) + var(--nav-h, 64px) + 2.2rem) !important;
+    min-height: clamp(380px, 40vw, 470px);
+}
+@media (max-width: 991.98px) {
+    body:has(.about-hero, .adm-hero, .bp-hero, .blog-hero, .contact-hero, .downloads-hero, .ev-hero, .events-hero, .fees-hero, .gallery-hero, .hta-hero, .legal-hero, .mbbs-hero, .partner-hero, .prog-hero, .schol-hero, .support-hero) .main-navbar { position: static; }
+    :is(.about-hero, .adm-hero, .bp-hero, .blog-hero, .contact-hero, .downloads-hero, .ev-hero, .events-hero, .fees-hero, .gallery-hero, .hta-hero, .legal-hero, .mbbs-hero, .partner-hero, .prog-hero, .schol-hero, .support-hero) { padding-top: calc(var(--th-h, 40px) + var(--bb-h, 70px) + 1.8rem) !important; }
+}
