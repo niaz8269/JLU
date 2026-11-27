@@ -4,7 +4,7 @@ use Illuminate\Support\Facades\Route;
 
 // public routes (converted from legacy PHP). Owned by the public conversion workstream.
 
-// $cacheable (defined in routes/web.php) = no session cookie + Cache-Control: max-age=86400, as on the original site.
+// $cacheable (defined in routes/web.php) = no session cookie + Cache-Control: max-age=600.
 
 // ---- batch A: home, about, mbbs, programs, admissions, fees, scholarships, support, privacy, terms, be-our-partner --
 // Clean URL and legacy `.php` suffix both work (same as the legacy catch-all).

@@ -14,7 +14,7 @@ class PublicCacheTest extends TestCase
     {
         foreach (['/', '/mbbs', '/about', '/fees', '/contact', '/blogs', '/gallery', '/adm-HtApply'] as $uri) {
             $response = $this->get($uri)->assertOk();
-            $this->assertStringContainsString('max-age=86400', $response->headers->get('Cache-Control'), $uri);
+            $this->assertStringContainsString('max-age=600', $response->headers->get('Cache-Control'), $uri);
             $this->assertStringContainsString('public', $response->headers->get('Cache-Control'), $uri);
             $this->assertCount(0, $response->headers->getCookies(), $uri);
             $this->assertStringNotContainsString('name="_token"', $response->getContent(), $uri);
@@ -25,7 +25,7 @@ class PublicCacheTest extends TestCase
     {
         foreach (['/login', '/register', '/events', '/submit-testimonial'] as $uri) {
             $response = $this->get($uri)->assertOk();
-            $this->assertStringNotContainsString('max-age=86400', (string) $response->headers->get('Cache-Control'), $uri);
+            $this->assertStringNotContainsString('max-age=600', (string) $response->headers->get('Cache-Control'), $uri);
             $this->assertNotCount(0, $response->headers->getCookies(), $uri);
         }
     }
