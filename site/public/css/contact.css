@@ -5,7 +5,7 @@
 
 /* ---------- hero + breadcrumb ---------- */
 .contact-hero {
-    background: linear-gradient(90deg, rgba(9,28,50,.92) 0%, rgba(9,28,50,.62) 55%, rgba(9,28,50,.38) 100%), url('../images/campus9.webp') center/cover no-repeat;
+    background: linear-gradient(to bottom, rgba(9,28,50,.5) 0%, rgba(9,28,50,0) 38%), linear-gradient(90deg, rgba(9,28,50,.74) 0%, rgba(9,28,50,.38) 55%, rgba(9,28,50,.1) 100%), url('../images/campus9.webp') center/cover no-repeat;
     color: #fff;
     min-height: clamp(260px, 34vw, 360px);
     display: flex; align-items: center;
