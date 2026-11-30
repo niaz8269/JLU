@@ -30,7 +30,8 @@
     </div>
 
     <div class="bp-wrap">
-        <div class="container">
+        <div class="container bp-container">
+          <div class="bp-layout">
             <article class="bp-article">
 
                 <!-- Featured Image -->
@@ -63,13 +64,6 @@
                 </aside>
                 @endif
 
-                @php($postFaqs = str_contains((string) $blog->content, 'FAQPage') ? [] : config('seo_faqs.blogs.' . $blog->slug, []))
-                @if ($postFaqs)
-                <div class="bp-faq" style="margin:2rem -1rem 0">
-                    @include('partials.seo-faq', ['faqs' => $postFaqs, 'faqTitle' => 'Frequently asked questions'])
-                </div>
-                @endif
-
                 <!-- Back link -->
                 <div class="bp-back">
                     <a href="{{ get_absolute_url('blogs') }}" class="ds-btn ds-btn--outline">
@@ -78,8 +72,55 @@
                 </div>
 
             </article>
+
+            @if (!empty($related_posts))
+            <aside class="bp-side bp-side--left" aria-label="Related blog posts">
+                <div class="bp-card">
+                    <h2 class="bp-card__title">More from the blog</h2>
+                    <ul class="bp-rel">
+                        @foreach ($related_posts as $rp)
+                        <li>
+                            <a href="{{ $rp['url'] }}" class="bp-rel__link">
+                                @if ($rp['image'])<img src="{{ $rp['image'] }}" alt="" loading="lazy" class="bp-rel__img">@endif
+                                <span class="bp-rel__text">
+                                    <span class="bp-rel__title">{{ $rp['title'] }}</span>
+                                    <span class="bp-rel__date">{{ $rp['date'] }}</span>
+                                </span>
+                            </a>
+                        </li>
+                        @endforeach
+                    </ul>
+                    <a href="{{ get_absolute_url('blogs') }}" class="bp-card__more">All blog posts &rarr;</a>
+                </div>
+            </aside>
+            @endif
+
+            <aside class="bp-side bp-side--right" aria-label="Recommended guides">
+                @if (!empty($recommended_guides))
+                <div class="bp-card">
+                    <h2 class="bp-card__title">Recommended guides</h2>
+                    <ul class="bp-guidelist">
+                        @foreach ($recommended_guides as $rg)
+                        <li><a href="{{ $rg['url'] }}">{{ $rg['title'] }}</a></li>
+                        @endforeach
+                    </ul>
+                </div>
+                @endif
+                <div class="bp-card bp-card--cta">
+                    <h2 class="bp-card__title">Questions about applying?</h2>
+                    <p>Write to our admissions team and we will check your documents and tell you the next step.</p>
+                    <a href="mailto:admissions@jlu.cas.moe" class="bp-cta-link">admissions@jlu.cas.moe</a>
+                    <a href="{{ get_absolute_url('contact') }}" class="ds-btn ds-btn--primary bp-cta-btn">Contact admissions</a>
+                </div>
+            </aside>
+          </div>
         </div>
     </div>
+
+    @php($postFaqs = str_contains((string) $blog->content, 'FAQPage') ? [] : config('seo_faqs.blogs.' . $blog->slug, []))
+    @if ($postFaqs)
+        @include('partials.seo-faq', ['faqs' => $postFaqs, 'faqTitle' => 'Frequently asked questions'])
+    @endif
 
 </div>
 

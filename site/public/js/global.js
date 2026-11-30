@@ -608,4 +608,10 @@ document.addEventListener('DOMContentLoaded', function () {
     document.addEventListener('DOMContentLoaded', setHeaderVars);
     window.addEventListener('load', setHeaderVars);
     window.addEventListener('resize', setHeaderVars);
+    // The top bar re-wraps when the web font arrives or the phone rotates: follow its real height.
+    if (window.ResizeObserver) {
+        var ro = new ResizeObserver(setHeaderVars);
+        ['.top-header', '.brand-bar', '.main-navbar'].forEach(function (s) { var e = document.querySelector(s); if (e) ro.observe(e); });
+    }
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(setHeaderVars);
 })();

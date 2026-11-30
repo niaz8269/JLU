@@ -1451,3 +1451,12 @@ body:has(.about-hero, .adm-hero, .bp-hero, .blog-hero, .contact-hero, .downloads
     body:has(.about-hero, .adm-hero, .bp-hero, .blog-hero, .contact-hero, .downloads-hero, .ev-hero, .events-hero, .fees-hero, .gallery-hero, .hta-hero, .legal-hero, .mbbs-hero, .partner-hero, .prog-hero, .schol-hero, .support-hero) .main-navbar { position: static; }
     :is(.about-hero, .adm-hero, .bp-hero, .blog-hero, .contact-hero, .downloads-hero, .ev-hero, .events-hero, .fees-hero, .gallery-hero, .hta-hero, .legal-hero, .mbbs-hero, .partner-hero, .prog-hero, .schol-hero, .support-hero) { padding-top: calc(var(--th-h, 40px) + var(--bb-h, 70px) + 1.8rem) !important; }
 }
+
+/* phones: Bootstrap's wide row gutters (g-5) are bigger than the container padding and push the page sideways */
+@media (max-width: 767.98px) {
+    .row.g-5, .row.gx-5 { --bs-gutter-x: 1.5rem; }
+    .row.g-5, .row.gy-5 { --bs-gutter-y: 2rem; }
+}
+@media (max-width: 575.98px) {
+    .ds-btn { white-space: normal; max-width: 100%; text-align: center; }
+}

@@ -69,6 +69,8 @@ class BlogController extends Controller
             'blog' => $blog,
             'published_date' => $this->blogs->publishedDate($blog),
             'featured_image' => $this->blogs->featuredImageUrl($blog),
+            'related_posts' => $this->blogs->relatedPosts($blog),
+            'recommended_guides' => $this->blogs->recommendedGuides(),
         ]);
     }
 }

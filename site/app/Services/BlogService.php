@@ -93,6 +93,38 @@ class BlogService
         return ! empty($blog->published_at) ? date('F j, Y', strtotime($blog->published_at)) : '';
     }
 
+    /** Other published posts for the side column of a post page (newest first, never the post itself). */
+    public function relatedPosts(Blog $blog, int $limit = 6): array
+    {
+        try {
+            $rows = Blog::query()->where('status', 'published')->where('id', '!=', $blog->id)
+                ->orderByDesc('published_at')->limit($limit)->get();
+        } catch (\Throwable $e) {
+            return [];
+        }
+        return $rows->map(fn (Blog $b) => [
+            'title' => (string) $b->title,
+            'url' => get_absolute_url(ltrim($this->path((string) $b->slug), '/')),
+            'date' => date('F j, Y', strtotime((string) $b->published_at)),
+            'image' => $this->hasImage($b->featured_image) ? get_absolute_url($b->featured_image) : null,
+        ])->all();
+    }
+
+    /** Programme guides for the side column of a post page (title, url, image). */
+    public function recommendedGuides(int $limit = 5): array
+    {
+        $wanted = ['mbbs-at-jilin-university', 'mbbs-eligibility-and-requirements-jilin-university', 'how-to-apply-mbbs-at-jilin-university',
+            'mbbs-fees-at-jilin-university', 'jilin-university-foundation-program', 'jilin-university-admission-2027', 'jilin-university-scholarships'];
+        $guides = config('seo_guides', []);
+        $out = [];
+        foreach ($wanted as $slug) {
+            if (isset($guides[$slug]['h1'])) {
+                $out[] = ['title' => (string) ($guides[$slug]['crumb'] ?? $guides[$slug]['h1']), 'url' => get_absolute_url($slug)];
+            }
+        }
+        return array_slice($out, 0, $limit);
+    }
+
     public function hasImage(?string $path): bool
     {
         return ! empty($path) && file_exists(public_path($path));

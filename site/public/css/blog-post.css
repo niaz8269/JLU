@@ -78,3 +78,53 @@
 .bp-404 { text-align: center; padding: 4rem 1.5rem; }
 .bp-404 h1 { font-family: var(--ds-font-display); font-size: 4rem; font-weight: 800; color: var(--ds-navy); margin: 0; }
 .bp-404 p { color: var(--ds-muted); font-size: 1.1rem; margin: .5rem 0 1.5rem; }
+
+/* ---------- three-column layout: related posts | article | guides ---------- */
+.bp-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2rem; }
+.bp-layout > .bp-article { width: 100%; max-width: 820px; margin: 0 auto; }
+.bp-side { min-width: 0; }
+.bp-card { background: #fff; border: 1px solid var(--ds-line); border-radius: var(--ds-r-lg) !important; padding: 1.1rem 1.15rem; box-shadow: var(--ds-shadow-sm); margin-bottom: 1.25rem; }
+.bp-card__title { font-family: var(--ds-font-display); font-size: 1.05rem; font-weight: 800; color: var(--ds-ink); margin: 0 0 .9rem; padding-bottom: .6rem; border-bottom: 2px solid var(--ds-navy); }
+.bp-card__more { display: inline-block; margin-top: .4rem; font-size: .9rem; font-weight: 700; color: var(--ds-navy); text-decoration: none; }
+.bp-card__more:hover { color: var(--ds-red); }
+.bp-rel, .bp-guidelist { list-style: none; margin: 0; padding: 0; }
+.bp-rel li { margin: 0 0 .9rem; }
+.bp-rel__link { display: flex; gap: .7rem; align-items: flex-start; text-decoration: none; color: inherit; }
+.bp-rel__img { width: 64px; height: 64px; object-fit: cover; border-radius: 8px !important; flex: 0 0 64px; }
+.bp-rel__text { display: block; min-width: 0; }
+.bp-rel__title { display: block; font-size: .92rem; font-weight: 700; line-height: 1.35; color: var(--ds-ink); overflow-wrap: anywhere; }
+.bp-rel__link:hover .bp-rel__title { color: var(--ds-red); }
+.bp-rel__date { display: block; font-size: .78rem; color: var(--ds-muted); margin-top: .2rem; }
+.bp-guidelist li { border-bottom: 1px solid var(--ds-line); }
+.bp-guidelist li:last-child { border-bottom: 0; }
+.bp-guidelist a { display: block; padding: .6rem 0; font-size: .93rem; font-weight: 600; color: var(--ds-navy); text-decoration: none; overflow-wrap: anywhere; }
+.bp-guidelist a:hover { color: var(--ds-red); }
+.bp-card--cta { background: var(--ds-navy-050); }
+.bp-card--cta p { font-size: .92rem; line-height: 1.55; color: var(--ds-body); margin: 0 0 .7rem; }
+.bp-cta-link { display: block; font-weight: 700; font-size: .9rem; color: var(--ds-navy); margin-bottom: .8rem; overflow-wrap: anywhere; }
+.bp-cta-btn { display: block; text-align: center; }
+
+/* tablet: the two side columns sit under the article, side by side */
+@media (min-width: 768px) and (max-width: 1199.98px) {
+    .bp-layout { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .bp-layout > .bp-article { grid-column: 1 / -1; }
+}
+/* wide screens: related posts left, article centre, guides right */
+@media (min-width: 1200px) {
+    .ds-page .bp-container { max-width: 1360px; }
+    .bp-layout { grid-template-columns: 250px minmax(0, 1fr) 250px; gap: 2.25rem; align-items: start; grid-template-areas: "left article right"; }
+    .bp-layout > .bp-article { grid-area: article; max-width: 780px; }
+    .bp-side--left { grid-area: left; }
+    .bp-side--right { grid-area: right; }
+    .bp-side { position: sticky; top: 110px; }
+}
+/* phones */
+@media (max-width: 575.98px) {
+    .bp-wrap { padding: 1.5rem 0 2.5rem; }
+    .post-body { font-size: 1rem; line-height: 1.75; }
+    .post-body h2 { font-size: 1.35rem; }
+    .post-body table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; white-space: normal; }
+    .post-body th, .post-body td { padding: .5rem .6rem; font-size: .9rem; min-width: 110px; }
+    .bp-hero h1 { font-size: 1.55rem; }
+    .bp-card { padding: .95rem 1rem; }
+}
