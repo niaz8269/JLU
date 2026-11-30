@@ -26,21 +26,24 @@ return [
         'facts' => $facts,
     ],
     'jilin-university-foundation-program' => [
-        'answer' => 'The Jilin University Foundation Programme is a 6-month pre-medical course, running from March to September, for students preparing for the MBBS. The course fee is ¥31,000–35,500. Applicants should be aged 18 to 30, and application materials are due by 31 December 2026. Registration on campus is on 1 March 2027, and top scorers are considered for priority MBBS admission.',
+        'answer' => 'The Jilin University Foundation Programme is a 6-month pre-medical course, running from March to September, for students preparing for the MBBS. The application fee is ¥600 and tuition is ¥6,000 per semester. Applicants should be aged 18 to 30, and application materials are due by 31 December 2026. Registration on campus is on 1 March 2027, and top scorers are considered for priority MBBS admission.',
         'facts' => [
             ['Programme', 'Foundation (Bridging Medicine), pre-medical'],
             ['Duration', '6 months, March to September'],
-            ['Course fee', '¥31,000–35,500'],
+            ['Application fee', '¥600'],
+            ['Tuition', '¥6,000 per semester'],
+            ['Hostel', 'Off campus, or ¥750 per month in the university hostel'],
             ['Age', '18 to 30'],
             ['Application deadline', '31 December 2026'],
             ['Registration', '1 March 2027 on campus'],
         ],
     ],
     'mbbs-fees-at-jilin-university' => [
-        'answer' => 'MBBS tuition at Jilin University is ¥35,000 per year. The degree takes six years: five years of study and a one-year clinical internship, taught in English in Changchun. The Foundation course before the MBBS lasts six months, from March to September, and costs ¥31,000–35,500. Contact us for other costs.',
+        'answer' => 'MBBS tuition at Jilin University is ¥35,000 per year. The degree takes six years: five years of study and a one-year clinical internship, taught in English in Changchun. The Foundation course before the MBBS lasts six months, from March to September, and has an application fee of ¥600 and tuition of ¥6,000 per semester. Contact us for other costs.',
         'facts' => [
             ['MBBS tuition', '¥35,000 per year'],
-            ['Foundation course fee (6 months)', '¥31,000–35,500'],
+            ['Foundation application fee', '¥600'],
+            ['Foundation tuition', '¥6,000 per semester'],
             ['Other costs', 'Contact us'],
         ],
     ],

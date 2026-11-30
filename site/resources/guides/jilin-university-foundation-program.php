@@ -5,7 +5,7 @@
 return [
     'updated' => '2026-11-27',
     'title' => 'Jilin University Foundation Programme 2027: Fees and Dates',
-    'description' => 'Jilin University Foundation (Bridging Medicine) programme: 6 months, March to September, course fee ¥31,000–35,500, age 18–30, documents and deadline.',
+    'description' => 'Jilin University Foundation (Bridging Medicine) programme: 6 months from March, tuition ¥6,000 per semester, application fee ¥600, age 18–30, documents.',
     'keywords' => 'Jilin University foundation program, Jilin University pre-medical, bridging medicine program, foundation programme China, JLU foundation 2027, pre-medical foundation MBBS',
     'eyebrow' => 'Foundation guide',
     'h1' => 'Jilin University Foundation Programme (Bridging Medicine) 2027',
@@ -32,12 +32,14 @@ return [
         ]],
 
         ['id' => 'fees', 'eyebrow' => 'Money', 'h' => 'Course fee', 'p' => [
-            "The Foundation course fee is ¥31,000–35,500 for the six-month course, from March to September. Contact us for other costs.",
+            "The Foundation course runs for six months, from March to September. The application fee is ¥600 and tuition is ¥6,000 per semester. For accommodation you can live off campus or pay ¥750 per month for the university hostel.",
         ], 'table' => [
             'caption' => 'Foundation programme fee',
             'head' => ['Item', 'Amount'],
             'rows' => [
-                ['Foundation course fee', '¥31,000–35,500'],
+                ['Application fee', '¥600'],
+                ['Tuition', '¥6,000 per semester'],
+                ['Hostel', 'Off campus, or ¥750 per month in the university hostel'],
                 ['Length', '6 months, March to September'],
                 ['Other costs', 'Contact us'],
             ],
@@ -75,7 +77,7 @@ return [
     ],
     'faqs' => [
         ['How long is the Foundation programme?', 'Six months, from March to September.'],
-        ['How much does it cost?', 'The Foundation course fee is ¥31,000–35,500 for the six-month course. Contact us for other costs.'],
+        ['How much does it cost?', 'The application fee is ¥600 and tuition is ¥6,000 per semester. For the hostel, live off campus or pay ¥750 per month for the university hostel.'],
         ['What is the application deadline?', 'Application materials are due by 31 December 2026. Contact us before you apply.'],
         ['What is the age range?', 'Applicants must be 18 to 30 years old, inclusive.'],
         ['Does it lead to the MBBS?', 'Successful completion gives a chance to enter the clinical medicine bachelor, and top scorers are considered for priority MBBS admission. It is not an automatic place.'],

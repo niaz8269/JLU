@@ -12,12 +12,13 @@ return [
     'lead' => 'One page with the yearly tuition for every programme, grouped by level, followed by the hostel rates. Where a figure is marked contact us, ask us for the current amount.',
     'crumb' => 'Jilin University tuition fees',
     'cta' => 'Ask about fees',
-    'answer' => "Tuition at Jilin University is charged in RMB per academic year. English-taught bachelor's fees listed here range from ¥23,000 to ¥50,000, with the MBBS at ¥35,000. Chinese-taught bachelor's programmes cost ¥19,000 to ¥25,000. Master's tuition runs from ¥21,000 to ¥33,000 and PhD tuition from ¥25,000 to ¥35,000. The six-month Foundation programme costs ¥31,000–35,500.",
+    'answer' => "Tuition at Jilin University is charged in RMB per academic year. English-taught bachelor's fees listed here range from ¥23,000 to ¥50,000, with the MBBS at ¥35,000. Chinese-taught bachelor's programmes cost ¥19,000 to ¥25,000. Master's tuition runs from ¥21,000 to ¥33,000 and PhD tuition from ¥25,000 to ¥35,000. The six-month Foundation programme has an application fee of ¥600 and tuition of ¥6,000 per semester.",
     'facts' => [
         ['Currency', 'Chinese yuan (¥), per academic year unless noted'],
         ['MBBS', '¥35,000 per year'],
         ['Stomatology (BDS)', '¥50,000 per year'],
-        ['Foundation programme (6 months)', '¥31,000–35,500'],
+        ['Foundation programme tuition', '¥6,000 per semester'],
+        ['Foundation application fee', '¥600'],
         ['Chinese Language and Culture Study', 'Contact us for the fee'],
     ],
     'sections' => [
@@ -58,7 +59,7 @@ return [
         ], 'link' => ['jilin-university-masters-and-phd-for-international-students', "Read the master's and PhD guide"], 'img' => ['src' => 'images/campus4.webp', 'alt' => 'The Qianwei campus of Jilin University', 'caption' => 'Jilin University campus.']],
 
         ['id' => 'foundation', 'eyebrow' => 'Foundation', 'h' => 'Foundation and language programme fees', 'p' => [
-            "The Foundation (Pre-Medical) programme is a six-month course, running from March to September. The Foundation course fee is ¥31,000–35,500.",
+            "The Foundation (Pre-Medical) programme is a six-month course, running from March to September. The application fee is ¥600 and tuition is ¥6,000 per semester.",
             "The non-degree Chinese Language and Culture Study has its own fee. Contact us for the current figure.",
         ], 'link' => ['jilin-university-foundation-program', 'Read the Foundation programme guide'], 'img' => ['src' => 'images/campus5.webp', 'alt' => 'Front view of a Jilin University building', 'caption' => 'Jilin University campus.']],
 
@@ -78,6 +79,6 @@ return [
         ['What are the master\'s fees?', "Master's tuition is ¥21,000 for Humanities and Social Sciences, ¥24,000 for Science, Engineering and Agriculture, ¥29,000 for Chinese-taught Medical Science and ¥33,000 for English-taught Medical programmes."],
         ['How much is the hostel?', 'The BDS hostel costs ¥25 to ¥35 per day, and the residence rates are listed in the accommodation guide. For MBBS and Foundation accommodation, contact us for other costs.'],
         ['What is the fee for Law, Nursing or Automotive Engineering?', 'Contact us for the current figure.'],
-        ['What does the Foundation programme cost?', 'The six-month Foundation course, March to September, costs ¥31,000–35,500.'],
+        ['What does the Foundation programme cost?', 'The six-month Foundation course, March to September, has an application fee of ¥600 and tuition of ¥6,000 per semester.'],
     ],
 ];

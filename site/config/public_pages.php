@@ -51,7 +51,7 @@ return [
     ],
     'fees' => [
         'page_title' => 'Jilin University Fees | MBBS Tuition ¥35,000 per Year',
-        'page_description' => 'MBBS fees at Jilin University: tuition ¥35,000 per year. Foundation programme course fee ¥31,000–35,500 for 6 months. Contact us for other costs.',
+        'page_description' => 'MBBS fees at Jilin University: tuition ¥35,000 per year. Foundation programme: application fee ¥600, tuition ¥6,000 per semester. Contact us for other costs.',
         'page_keywords' => 'china mbbs fees, MBBS fees in China, Jilin University fees, JLU tuition, MBBS cost in China, MBBS China fee structure, study MBBS China cost',
         'page_url' => 'https://jlu.cas.moe/fees',
         'page_image' => 'https://jlu.cas.moe/images/logo.png',
@@ -109,7 +109,7 @@ return [
         ['q' => 'What is the MBBS tuition fee?',
          'a' => 'MBBS tuition at Jilin University is ¥35,000 per year.'],
         ['q' => 'How much is the Foundation programme?',
-         'a' => 'The Foundation programme is a 6-month course from March to September, and its fee is ¥31,000–35,500.'],
+         'a' => 'The Foundation programme is a 6-month course from March to September, with an application fee of ¥600 and tuition of ¥6,000 per semester.'],
         ['q' => 'Can I get a scholarship to reduce MBBS fees?',
          'a' => 'The MBBS scholarship is ¥8,000 a year for good-performing students, based on performance in class exams, attendance and class behaviour. See our scholarships page.'],
         ['q' => 'How and when do I pay the fees?',

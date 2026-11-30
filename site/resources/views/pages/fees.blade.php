@@ -77,7 +77,9 @@
                     </div>
                     <table class="fee-table">
                         <tbody>
-                            <tr><th>Foundation course fee</th><td>¥31,000–35,500</td></tr>
+                            <tr><th>Application fee</th><td>¥600</td></tr>
+                            <tr><th>Tuition</th><td>¥6,000 per semester</td></tr>
+                            <tr><th>Hostel</th><td>Off campus, or ¥750 per month in the university hostel</td></tr>
                         </tbody>
                     </table>
                 </div>

@@ -374,7 +374,9 @@
                                                         <tr><th>Item</th><th>Amount (¥)</th></tr>
                                                     </thead>
                                                     <tbody>
-                                                        <tr><td>Foundation course fee (6 months, March to September)</td><td>31,000–35,500</td></tr>
+                                                        <tr><td>Foundation application fee</td><td>600</td></tr>
+                                                        <tr><td>Foundation tuition (per semester)</td><td>6,000</td></tr>
+                                                        <tr><td>Hostel (per month, university hostel; or live off campus)</td><td>750</td></tr>
                                                     </tbody>
                                                 </table>
                                             </div>

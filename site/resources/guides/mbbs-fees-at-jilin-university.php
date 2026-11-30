@@ -33,12 +33,14 @@ return [
         ], 'img' => ['src' => 'images/campus3.webp', 'alt' => 'Jilin University building and lawn', 'caption' => 'Jilin University, Changchun.']],
 
         ['id' => 'foundation', 'eyebrow' => 'Foundation', 'h' => 'Foundation course fee', 'p' => [
-            "The Foundation programme is Jilin University's own pre-medical course. It lasts six months, from March to September, and the fee is ¥31,000–35,500. Successful completion gives a chance to enter the clinical medicine bachelor, and top scorers are considered for priority MBBS admission.",
+            "The Foundation programme is Jilin University's own pre-medical course. It lasts six months, from March to September, and the application fee is ¥600 with tuition of ¥6,000 per semester. Successful completion gives a chance to enter the clinical medicine bachelor, and top scorers are considered for priority MBBS admission.",
         ], 'table' => [
             'caption' => 'Foundation (Pre-Medical) programme',
             'head' => ['Item', 'Detail'],
             'rows' => [
-                ['Course fee', '¥31,000–35,500'],
+                ['Application fee', '¥600'],
+                ['Tuition', '¥6,000 per semester'],
+                ['Hostel', 'Off campus, or ¥750 per month in the university hostel'],
                 ['Length', '6 months, March to September'],
                 ['Application materials due', '31 December 2026'],
             ],
@@ -56,7 +58,7 @@ return [
     ],
     'faqs' => [
         ['How much is the MBBS tuition at Jilin University?', 'MBBS tuition is ¥35,000 per year.'],
-        ['How much is the Foundation programme?', 'The Foundation course lasts six months, from March to September, and its fee is ¥31,000–35,500.'],
+        ['How much is the Foundation programme?', 'The Foundation course lasts six months, from March to September, with an application fee of ¥600 and tuition of ¥6,000 per semester.'],
         ['Is there a scholarship for MBBS students?', 'Yes. The MBBS scholarship is ¥8,000 a year for good-performing students, based on performance in class exams, attendance and class behaviour.'],
         ['What about other costs?', 'Contact us for other costs.'],
         ['Is the tuition charged every year?', 'Yes. MBBS tuition of ¥35,000 is charged per year of study.'],

@@ -41,7 +41,7 @@ return [
 
         ['id' => 'medicine', 'eyebrow' => 'Medicine', 'h' => 'Applying for the MBBS or the Foundation programme', 'p' => [
             "The MBBS is a six-year English-taught course: five years of study and a one-year supervised internship. Applicants must be 18 to 30, hold a valid foreign passport, have graduated from high school and score 70 (or grade C) or above in mathematics, physics, chemistry and biology. They also need an English proficiency certificate and a CSCA (China Scholastic Competency Assessment) result, and an interview with the medical faculty decides the final admission.",
-            "The Foundation programme is a separate six-month programme that runs from March to September. Its fee is ¥31,000–35,500. Applications for it close on 31 December 2026, and registration on campus is on 1 March 2027. Completing it gives a chance to enter the clinical medicine bachelor, and top scorers are considered for priority MBBS admission.",
+            "The Foundation programme is a separate six-month programme that runs from March to September. The application fee is ¥600 and tuition is ¥6,000 per semester. Applications for it close on 31 December 2026, and registration on campus is on 1 March 2027. Completing it gives a chance to enter the clinical medicine bachelor, and top scorers are considered for priority MBBS admission.",
         ], 'link' => ['mbbs-eligibility-and-requirements-jilin-university', 'Check the MBBS requirements'], 'img' => ['src' => 'images/campus3.webp', 'alt' => 'Jilin University building and lawn', 'caption' => 'Jilin University campus.']],
 
         ['id' => 'other-bachelors', 'eyebrow' => 'Bachelor', 'h' => "Other bachelor's programmes", 'p' => [
