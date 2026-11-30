@@ -18,5 +18,14 @@ return [
         'masters-and-phd-applications-2027-28-open-december-2026-jilin-university' => [
             'title' => 'Master\'s and PhD 2027–28 Applications Open',
         ],
+        'csca-exam-2026-27-dates-subjects-jilin-university-applicants' => [
+            'title' => 'CSCA 2026-27: Dates, Subjects and Planning',
+        ],
+        'foundation-programme-or-direct-mbbs-jilin-university-which-route-2027' => [
+            'title' => 'Foundation or Direct MBBS at Jilin University?',
+        ],
+        'hsk-at-jilin-university-which-programmes-need-it-and-which-do-not' => [
+            'title' => 'HSK at Jilin University: Who Needs It',
+        ],
     ],
 ];
