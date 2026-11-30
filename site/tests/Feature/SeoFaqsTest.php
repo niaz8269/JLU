@@ -30,6 +30,20 @@ class SeoFaqsTest extends TestCase
         $this->assertSame(count($questions), count(array_unique($questions)));
     }
 
+    public function test_every_blog_post_has_at_least_five_faqs(): void
+    {
+        $slugs = array_keys(config('blog_seo.posts'));
+        $this->assertNotEmpty($slugs);
+        foreach ($slugs as $slug) {
+            $faqs = config('seo_faqs.blogs.' . $slug, []);
+            $this->assertGreaterThanOrEqual(5, count($faqs), $slug . ' needs at least five FAQs');
+            foreach ($faqs as $row) {
+                $this->assertNotSame('', trim($row[0]));
+                $this->assertNotSame('', trim($row[1]));
+            }
+        }
+    }
+
     public function test_listed_blog_post_gets_faqs_and_others_do_not(): void
     {
         $slug = array_key_first(config('seo_faqs.blogs'));
